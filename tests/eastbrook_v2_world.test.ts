@@ -72,10 +72,10 @@ function dry(x: number, z: number): boolean {
 
 describe('eastbrook v2: the import is the whole of the vale', () => {
   it('pins the golden counts of the current design export', () => {
-    // 1081, was 1071: Aura's re-export carries the town palisade and the East and West
-    // gate builds and drops boxes for actors that no longer exist. 47 points, was 46:
+    // 1080, was 1071: Aura's re-export carries the town palisade and the East and West
+    // gate builds and drops boxes for actors that no longer exist (and a tent flap's box). 47 points, was 46:
     // camp_starter_meadow, the near-town starter camp outside the east gate.
-    expect(EBV2_COLLIDERS.length).toBe(1081);
+    expect(EBV2_COLLIDERS.length).toBe(1080);
     expect(EBV2_POINTS.length).toBe(47);
     expect(EBV2_TREES.length).toBe(259);
     // 124, was 125: with the resite converged (it looks through the service bodies

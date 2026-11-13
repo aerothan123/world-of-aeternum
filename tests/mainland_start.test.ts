@@ -9,11 +9,10 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { canObserveEntity } from '../server/entity_observation';
 import { characterCreationTestSeam } from '../server/main';
 import { realmValeOnly } from '../server/sim_boot_config';
-import { campSpawnOffset } from '../src/sim/camp_scatter';
 import { isBlocked } from '../src/sim/colliders';
-import { CHAPTER_ONE_CAMPS, CHAPTER_ONE_QUESTS } from '../src/sim/content/chapter_one';
+import { CHAPTER_ONE_QUESTS } from '../src/sim/content/chapter_one';
 import { isOnProvingShore, PROVING_SHORE_ARRIVAL } from '../src/sim/content/proving_shore';
-import { NPCS, PLAYER_START, QUESTS, zoneAt } from '../src/sim/data';
+import { CAMPS, MOBS, NPCS, PLAYER_START, QUESTS, zoneAt } from '../src/sim/data';
 import { onMobKilledForQuests } from '../src/sim/quests/quest_credit';
 import { resolveSavedPosExit, savedZoneId } from '../src/sim/saved_pos_exit';
 import { Sim } from '../src/sim/sim';
@@ -30,8 +29,10 @@ import { groundHeight, waterLevel, waterLevelAt } from '../src/sim/world';
 import { WORLD_SEED } from '../src/sim/world_seed';
 
 const INTRO = 'c1_00_meadow_wolves';
-const STARTER_CAMP = CHAPTER_ONE_CAMPS.find(
-  (c) => c.mobId === 'forest_wolf' && c.center.x === -118 && c.center.z === -148,
+// The starter killing ground is the vale's own level 1 to 2 Forest Wolf camp north of
+// town (zone1.ts), which the resite stands on the V2 design; no extra camp is added.
+const STARTER_CAMP = CAMPS.find(
+  (c) => c.mobId === 'forest_wolf' && Math.hypot(c.center.x + 22, c.center.z - 16) < 4,
 );
 const corren = NPCS.marshal_redbrook;
 
@@ -170,7 +171,7 @@ describe('vale-only world', () => {
     expect(gated.enterDungeon('sunken_bastion', gated.playerId)).toBe(false);
   });
 
-  it('spawns the starter wolf meadow: five level 1 to 2 wolves on the ground', () => {
+  it('spawns the starter wolf meadow: level 1 to 2 wolves on the ground', () => {
     expect(STARTER_CAMP).toBeDefined();
     const camp = STARTER_CAMP!;
     const wolves = [...gated.entities.values()].filter(
@@ -179,7 +180,7 @@ describe('vale-only world', () => {
         e.templateId === 'forest_wolf' &&
         Math.hypot(e.pos.x - camp.center.x, e.pos.z - camp.center.z) <= camp.radius + 1,
     );
-    expect(wolves.length).toBe(5);
+    expect(wolves.length).toBeGreaterThanOrEqual(camp.count);
     for (const w of wolves) {
       expect(w.level).toBeGreaterThanOrEqual(1);
       expect(w.level).toBeLessThanOrEqual(2);
@@ -191,19 +192,14 @@ describe('vale-only world', () => {
 describe('starter wolf meadow placement', () => {
   it('sits a short walk from the start, on dry, clear vale ground', () => {
     const camp = STARTER_CAMP!;
-    expect(camp.levelMin).toBe(1);
-    expect(camp.levelMax).toBe(2);
-    expect(camp.offStream).toBe(true);
+    expect(MOBS.forest_wolf.minLevel).toBe(1);
+    expect(MOBS.forest_wolf.maxLevel).toBe(2);
     const walk = Math.hypot(camp.center.x - MAINLAND_START.x, camp.center.z - MAINLAND_START.z);
-    expect(walk).toBeLessThan(120);
-    for (let i = 0; i < camp.count; i++) {
-      const o = campSpawnOffset(i, camp.count, camp.radius, 0, 0);
-      const x = camp.center.x + o.x;
-      const z = camp.center.z + o.z;
-      expect(zoneAt(x, z)?.id).toBe('eastbrook_vale');
-      expect(dry(x, z), `slot ${i} wet`).toBe(true);
-      expect(isBlocked(WORLD_SEED, x, z, 0.5), `slot ${i} blocked`).toBe(false);
-    }
+    // About 175 yd (under half a minute's run) from the start below the south gate.
+    // Its slots on the V2 ground are pinned with every vale camp's in
+    // tests/eastbrook_v2_world.test.ts and tests/eastbrook_camp_spacing.test.ts.
+    expect(walk).toBeLessThan(200);
+    expect(zoneAt(camp.center.x, camp.center.z)?.id).toBe('eastbrook_vale');
   });
 });
 

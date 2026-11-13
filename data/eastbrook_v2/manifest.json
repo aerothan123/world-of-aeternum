@@ -1,11 +1,11 @@
 {
   "note": "Written by scripts/eastbrook_v2/import_eastbrook_v2.ts. Do not edit by hand.",
   "source": {
-    "commit": "59987a1f6f1599e1996c10c9d020cc1970c021e7",
+    "commit": "9ac3b1bf8430deeb765ee648b6037df3bb21166c",
     "files": {
       "heightfield.json": "b4551c2194d49a825de922c47fd058e003b6087410d91239028e3a88122aae91",
-      "colliders.json": "79f715ed26ee45ad5c8ac52c735ab101614ec65ee36a7f099dbb04ad72be5c32",
-      "points.json": "56b94cf6fa19e50be43b97445381ff9c4d06dcafc80d419cef9678023b86dde4",
+      "colliders.json": "c1da91021f948461ff9fe6c7dcec56bb4b59ab0c0a4e805a95270d871092f76e",
+      "points.json": "d10529a2eef6f3719dc4ce2d1c170c9d9011aa01a39949ac5b6bf439eecbc05c",
       "nodes.json": "e05d59f518a96b3745612b6eebd62efe3bab6b33d65ac0d78c3e63a501a5dee2",
       "roads.json": "10e7b1a835ef54fcfd6162acbbeb148a1c983a36722614c247a6834ac298c878"
     }
@@ -14,7 +14,7 @@
     "fieldCells": 162811,
     "waterCells": 28570,
     "meanWaterSurface": 4.2,
-    "colliders": 1081,
+    "colliders": 1080,
     "collidersSkipped": {
       "outside": 0,
       "overhead": 44,

@@ -787,7 +787,6 @@ export const EBV2_COLLIDERS: readonly Ebv2ColliderRow[] = [
   [69.65,22.42,1.1,1.83,-2.0385,7.7],
   [67.98,24.99,0.9,0.01,-2.0385,6.78],
   [63.44,37.74,1.1,1.83,1.3422,7.7],
-  [64.45,34.85,0.9,0.01,1.3422,6.78],
   [57.44,32.63,1.1,1.83,0.3857,7.7],
   [60.39,31.79,0.9,0.01,0.3857,6.78],
   [57.01,28.43,1.76,0.62,1.9199,5.88],
@@ -1871,7 +1870,6 @@ export const EBV2_COLLIDER_IDS: readonly string[] = [
   'col_27598',
   'col_27599',
   'col_27600',
-  'col_27601',
   'col_27602',
   'col_27603',
   'col_27604',
@@ -2203,7 +2201,7 @@ export const EBV2_POINTS: readonly Ebv2Point[] = [
   {"id":"camp_boarmeadow","kind":"camp","name":"BoarMeadow","x":114,"y":6.34,"z":116,"radius":30},
   {"id":"camp_wolfden","kind":"camp","name":"WolfDen","x":-38.5,"y":7.81,"z":137,"radius":22},
   {"id":"camp_graveyard","kind":"camp","name":"Graveyard","x":146.28,"y":17.03,"z":-117.59,"radius":18},
-  {"id":"camp_starter_meadow","kind":"camp","name":"StarterMeadow","x":70,"y":2.16,"z":-50,"radius":20},
+  {"id":"camp_starter_meadow","kind":"camp","name":"StarterMeadow","x":20,"y":2.62,"z":18,"radius":20},
   {"id":"player_spawn","kind":"spawn","name":"Player spawn, EBV_PlayerStart","x":-16,"y":0.39,"z":-158},
   {"id":"svc_inn","kind":"service","name":"Inn, the Kettle and Cradle","x":-32.87,"y":1.5,"z":-89.8},
   {"id":"svc_bank","kind":"service","name":"Counting house","x":-42.4,"y":1.5,"z":-100.01},
@@ -2245,7 +2243,7 @@ export const EBV2_POINTS: readonly Ebv2Point[] = [
   {"id":"gate_east","kind":"gate","name":"East gate","x":69.41,"y":1.28,"z":-86.34,"width":4.7},
   {"id":"camp_bandit_lookout","kind":"npc_spot","name":"Bandit camp lookout","x":61.09,"y":8.26,"z":18.88},
   {"id":"dock_ferry","kind":"dock","name":"Ferry dock, the Moonrest ferry","x":-233,"y":-2.36,"z":97,"width":4.4},
-  {"id":"camp_banditcamp_muster","kind":"npc_spot","name":"Bandit camp muster ground","x":62.5,"y":5.16,"z":26},
+  {"id":"camp_banditcamp_muster","kind":"npc_spot","name":"Bandit camp muster ground","x":66,"y":5.16,"z":26},
 ];
 
 export const EBV2_NODES: readonly Ebv2Node[] = [

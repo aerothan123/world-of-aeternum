@@ -274,22 +274,6 @@ export const CHAPTER_ONE_CAMPS: CampDef[] = [
   { mobId: 'veiled_rite_tender', center: { x: 107, z: -41 }, radius: 5, count: 3, offStream: true },
   { mobId: 'culvert_rat', center: { x: -109, z: -98 }, radius: 7, count: 5, offStream: true },
   { mobId: 'quarry_burrower', center: { x: 5, z: 175 }, radius: 7, count: 4, offStream: true },
-  // The mainland start's easy killing ground (owner, 2026-11: the Proving Shore
-  // is retired and new characters start at the foot of the south lane into
-  // Eastbrook). The vale's own level 1 to 2 Forest Wolves, a short walk east of
-  // the start on the open river meadow: dry, flat, clear of colliders, its disc
-  // 60 yd beyond the town edge and clear of every lot door and placed NPC
-  // (tests/hub_safe_zone.test.ts, tests/mainland_start.test.ts). Hunted by
-  // c1_00_meadow_wolves, the first quest. offStream like every chapter camp.
-  {
-    mobId: 'forest_wolf',
-    center: { x: -118, z: -148 },
-    radius: 20,
-    count: 5,
-    levelMin: 1,
-    levelMax: 2,
-    offStream: true,
-  },
 ];
 
 // ---------------------------------------------------------------------------
