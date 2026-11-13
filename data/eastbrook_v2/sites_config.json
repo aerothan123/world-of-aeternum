@@ -102,7 +102,7 @@
   "campFollowers": { "supply_crate": "vale_bandit" },
   "searchRadius": {
     "npc": 16,
-    "object": 14,
+    "object": 24,
     "camp": 110,
     "station": 8,
     "service": 8,

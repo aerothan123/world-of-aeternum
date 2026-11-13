@@ -6,7 +6,7 @@
   "waterEdgeBlend": 6,
   "overheadClearance": 2.2,
   "flatTop": 0.35,
-  "openFrames": ["EBV_GateNorth_Frame", "EBV_GateSouth_Frame"],
+  "openFrames": ["EBV_GateNorth_Frame", "EBV_GateSouth_Frame", "EBV_GateEast_Frame", "EBV_GateWest_Frame"],
   "openFramePost": 0.35,
   "serviceProps": ["EBV_NoticeBoard"],
   "restBuildings": ["EBV_Inn_KettleAndCradle"],

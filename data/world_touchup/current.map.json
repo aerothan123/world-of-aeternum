@@ -1,14 +1,14 @@
 {
   "version": 2,
   "meta": {
-    "id": "live-4727f-88df516b-db0dc0db-14b3-b4ad9a78-f493dfc8",
+    "id": "live-4729a-b663730d-bec328dd-14b3-b4ad9a78-f493dfc8",
     "name": "Live world",
     "description": "",
     "createdAt": 0,
     "updatedAt": 0,
     "seed": 20061,
     "parentId": "",
-    "overworldBase": "4727f-88df516b-db0dc0db",
+    "overworldBase": "4729a-b663730d-bec328dd",
     "overworldRevision": "14b3-b4ad9a78-f493dfc8"
   },
   "content": {
@@ -1534,8 +1534,8 @@
       {
         "mobId": "vale_bandit",
         "center": {
-          "x": 66,
-          "z": 26
+          "x": 120,
+          "z": 2
         },
         "radius": 28.5,
         "count": 6
@@ -3482,10 +3482,10 @@
         "name": "The Merchant",
         "title": "Keeper of the World Market",
         "pos": {
-          "x": -4.4,
-          "z": -99.26
+          "x": -15.69,
+          "z": -98.13
         },
-        "facing": 0,
+        "facing": 1.1678990529485531,
         "color": 13938487,
         "questIds": [],
         "greeting": "Welcome to the World Market, $C. Buy from every adventurer in the realm, or set out your own wares and let coin find you.",
@@ -3496,8 +3496,8 @@
         "name": "Warden Corren Stoutvale",
         "title": "Lanternwarden Commander",
         "pos": {
-          "x": -3.49,
-          "z": -106.72
+          "x": -4.44,
+          "z": -106.63
         },
         "facing": -1.9787985229559204,
         "color": 12031243,
@@ -3523,8 +3523,8 @@
         "name": "Silven Brackett",
         "title": "Provisioner",
         "pos": {
-          "x": -4.26,
-          "z": -96.82
+          "x": -14.85,
+          "z": -95.8
         },
         "facing": 2.1995926132103296,
         "color": 1999945,
@@ -3588,8 +3588,8 @@
         "name": "Brother Aldric",
         "title": "Priest of the Vale",
         "pos": {
-          "x": -3.15,
-          "z": -57.45
+          "x": 8.06,
+          "z": -71.03
         },
         "facing": -0.9599310885968813,
         "color": 16251385,
@@ -3618,7 +3618,7 @@
         "title": "Armorer & Weaponsmith",
         "pos": {
           "x": 1.8,
-          "z": -108.15
+          "z": -107.7
         },
         "facing": -2.7925268031909276,
         "color": 7371644,
@@ -3653,8 +3653,8 @@
         "name": "Foreman Odell",
         "title": "Mine Foreman",
         "pos": {
-          "x": 1.25,
-          "z": -81.17
+          "x": 0.46,
+          "z": -80.6
         },
         "facing": -1.5328398816065827,
         "color": 10502144,
@@ -3707,8 +3707,8 @@
         "name": "Saul the Chronicler",
         "title": "The Vale Chronicle",
         "pos": {
-          "x": -15.96,
-          "z": -98.28
+          "x": -4.49,
+          "z": -98.52
         },
         "facing": 0.5880026035475675,
         "color": 13666862,
@@ -3772,8 +3772,8 @@
         "name": "Weaver Ottilie",
         "title": "Master of the Loom",
         "pos": {
-          "x": -0.69,
-          "z": -77.26
+          "x": 6.69,
+          "z": -76.92
         },
         "facing": -1.5707963267948966,
         "color": 7430568,
@@ -3793,8 +3793,8 @@
         "name": "Tinker Gizzel",
         "title": "Master of the Toolworks",
         "pos": {
-          "x": 1.82,
-          "z": -84.52
+          "x": 1.2,
+          "z": -84.2
         },
         "facing": -1.5707963267948966,
         "color": 11570519,
@@ -4389,10 +4389,10 @@
         "name": "FURY",
         "title": "Honor Quartermaster",
         "pos": {
-          "x": -14.2,
-          "z": -119.43
+          "x": -20.37,
+          "z": -121.69
         },
-        "facing": -2.530605592600772,
+        "facing": 1.6416159074100836,
         "color": 11872810,
         "questIds": [],
         "greeting": "The sands remember every victory. Spend your honor well.",
@@ -5805,8 +5805,8 @@
         "name": "Captain Althea",
         "title": "Lanternwarden Quartermaster",
         "pos": {
-          "x": -9.04,
-          "z": -56.99
+          "x": 5.83,
+          "z": -71.5
         },
         "facing": -0.96,
         "color": 15521146,
@@ -5870,8 +5870,8 @@
         "name": "Taskmaster Kaelen",
         "title": "World Quest Taskmaster",
         "pos": {
-          "x": -2.8,
-          "z": -91
+          "x": -3.05,
+          "z": -100.49
         },
         "facing": -2.1,
         "color": 9071184,
@@ -6139,8 +6139,8 @@
         "name": "Olvessa",
         "title": "Herb Terrace Keeper",
         "pos": {
-          "x": -57.28,
-          "z": -93.06
+          "x": -57.66,
+          "z": -93.26
         },
         "facing": 0,
         "color": 7048739,
@@ -6171,8 +6171,8 @@
         "name": "Wenna Nookwright",
         "title": "Carpenter",
         "pos": {
-          "x": 1.01,
-          "z": -78.9
+          "x": 0.13,
+          "z": -78.28
         },
         "facing": 1.5707963267948966,
         "color": 9136970,
@@ -6306,8 +6306,8 @@
         "name": "Orwin Pellock",
         "title": "Historian",
         "pos": {
-          "x": -3.15,
-          "z": -51.65
+          "x": 7.85,
+          "z": -73.42
         },
         "facing": 1.5707963267948966,
         "color": 8019086,
@@ -6530,16 +6530,16 @@
         "name": "Stolen Supply Crate",
         "positions": [
           {
-            "x": 50.01,
-            "z": 34.12
+            "x": 112.32,
+            "z": 1.79
           },
           {
-            "x": 58.5,
-            "z": 26
+            "x": 112.35,
+            "z": 1.65
           },
           {
-            "x": 67.65,
-            "z": 32.65
+            "x": 122,
+            "z": 9
           },
           {
             "x": 106,
@@ -7323,27 +7323,27 @@
         "positions": [
           {
             "x": -55,
-            "z": -74.5
+            "z": -63.5
           },
           {
-            "x": -44,
-            "z": -79
+            "x": -47.96,
+            "z": -63.5
           },
           {
-            "x": -58,
-            "z": -70
+            "x": -59.5,
+            "z": -60.62
           },
           {
             "x": -62,
             "z": -65
           },
           {
-            "x": -50,
-            "z": -74
+            "x": -51.5,
+            "z": -59.56
           },
           {
-            "x": -67.25,
-            "z": -63.98
+            "x": -67,
+            "z": -62
           }
         ]
       },
@@ -7352,8 +7352,8 @@
         "name": "Eastbrook Freight Wagon",
         "positions": [
           {
-            "x": -76.02,
-            "z": -66.8
+            "x": -76.82,
+            "z": -58.62
           }
         ]
       },
@@ -7665,8 +7665,8 @@
         "name": "Black Cloth Snag",
         "positions": [
           {
-            "x": -8.2,
-            "z": -40.88
+            "x": 4.67,
+            "z": -55.28
           }
         ]
       },
@@ -7700,15 +7700,15 @@
         "positions": [
           {
             "x": 10,
-            "z": -54.5
+            "z": -56
           },
           {
             "x": 0,
-            "z": -52
+            "z": -51.5
           },
           {
-            "x": 6.5,
-            "z": -54.02
+            "x": 6,
+            "z": -55.5
           }
         ]
       },
@@ -7718,7 +7718,7 @@
         "positions": [
           {
             "x": 8,
-            "z": -52
+            "z": -51
           },
           {
             "x": -3.37,
@@ -7877,12 +7877,12 @@
         "name": "Founders' Prayer Board",
         "positions": [
           {
-            "x": -16.6,
-            "z": -49.98
+            "x": -3.73,
+            "z": -64.88
           },
           {
-            "x": -20.7,
-            "z": -48.88
+            "x": -7.83,
+            "z": -63.78
           }
         ]
       },
@@ -7891,8 +7891,8 @@
         "name": "Faded Founding Map",
         "positions": [
           {
-            "x": -16.54,
-            "z": -46.13
+            "x": -4.33,
+            "z": -60.28
           }
         ]
       },
@@ -7901,8 +7901,8 @@
         "name": "Reading Desk",
         "positions": [
           {
-            "x": -21.45,
-            "z": -47.37
+            "x": -8.33,
+            "z": -59.78
           }
         ]
       },
@@ -8119,8 +8119,8 @@
             "z": -69.5
           },
           {
-            "x": -46,
-            "z": -66
+            "x": -45.75,
+            "z": -67.48
           },
           {
             "x": -45.5,

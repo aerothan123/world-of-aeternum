@@ -72,16 +72,21 @@ function dry(x: number, z: number): boolean {
 
 describe('eastbrook v2: the import is the whole of the vale', () => {
   it('pins the golden counts of the current design export', () => {
-    expect(EBV2_COLLIDERS.length).toBe(1071);
-    expect(EBV2_POINTS.length).toBe(46);
+    // 1081, was 1071: Aura's re-export carries the town palisade and the East and West
+    // gate builds and drops boxes for actors that no longer exist. 47 points, was 46:
+    // camp_starter_meadow, the near-town starter camp outside the east gate.
+    expect(EBV2_COLLIDERS.length).toBe(1081);
+    expect(EBV2_POINTS.length).toBe(47);
     expect(EBV2_TREES.length).toBe(259);
     // 124, was 125: with the resite converged (it looks through the service bodies
     // that move with their service), the Moonrest ferry bell keeps its own authored
     // spot on the west cove bank and needs no site of its own. 126 now: the
     // Realm Builder monument's own site (svc:monument), and a freight crate
     // (obj:eastbrook_freight_crate@-55,-75) that steps into the freight yard's
-    // one walkable pocket.
-    expect(Object.keys(EBV2_SITES).length).toBe(126);
+    // one walkable pocket. 130 now: on Aura's re-sited town (houses and gardens over the
+    // old freight yard) the freight crates and other town objects step to the nearest
+    // clear spot within the object search radius instead of keeping authored spots.
+    expect(Object.keys(EBV2_SITES).length).toBe(130);
   });
 
   it('resolves every design point the content is tied to', () => {
