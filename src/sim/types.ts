@@ -6318,6 +6318,17 @@ export interface ZoneDef {
   xMin?: number;
   xMax?: number;
   /**
+   * Extra rectangles that belong to this zone for LOOKUPS only (zoneAt and
+   * zoneContaining answer this zone inside them, ahead of every zone rect).
+   * For ground a zone's own design reaches past its rect: the band cascades
+   * (terrain shape, palettes, sky), the border ridges and the world bounds read
+   * zMin/zMax/xMin/xMax alone, so an annex moves no ground and no float.
+   * World space, with compass keys on purpose: the frontier spread
+   * (frontier/spread.ts) maps every {zMin, zMax} rect and {x, z} point south of
+   * z -180 out of the authored frame, and an annex is already where it lies.
+   */
+  annexes?: { west: number; east: number; south: number; north: number }[];
+  /**
    * Road passes through a COLUMN border (a shared vertical edge with the
    * neighbor east or west), the sideways twin of southPassX: the z where
    * the border ridge opens. Only read when such an edge exists.

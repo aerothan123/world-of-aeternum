@@ -399,10 +399,11 @@ const IN_GLIMMERMERE_SHALLOWS = { x: -55, z: 765 }; // above the line, inside th
 const ON_WICKHARBOR_COVE_FLOOR = { x: 448, z: 400 }; // 3.6yd under the sea plane, no declared body
 const ON_A_DRY_SHORE_WITH_WATER_IN_REACH = { x: 210, z: -24 }; // dry underfoot, sea inside the disc
 const ON_MAZE_WALL_POCKET = { x: -232, z: 452 }; // steep, and encloses its own standable foot
-const ON_THE_EASTBROOK_NORTH_LANE = { x: 0, z: 10 }; // the road itself: dry, flat, unblocked
+const ON_THE_EASTBROOK_HIGH_STREET = { x: -70, z: -100 }; // the road itself: dry, flat, unblocked
 
 const MAZE_WALL_FLOOD_BOX = boxAround([ZONES[0].hub, ON_MAZE_WALL_POCKET]);
-const MAZE_WALL_FLOOD = floodFrom(ZONES[0].hub, MAZE_WALL_FLOOD_BOX);
+// from the nearest open cell: plan r2 seats the auction hall on the hub's own centre
+const MAZE_WALL_FLOOD = floodFrom(hubFloodStart(ZONES[0]), MAZE_WALL_FLOOD_BOX);
 
 describe('farm patch placement: every bed sits on ground a player can work', () => {
   it('the table is well formed: unique ids, tiered zones, beds on every patch', () => {
@@ -612,9 +613,11 @@ describe('farm patch placement: every bed sits on ground a player can work', () 
     expect(ON_MAZE_WALL_POCKET.x).toBeLessThanOrEqual(MAZE_WALL_FLOOD_BOX.xMax);
     expect(ON_MAZE_WALL_POCKET.z).toBeGreaterThanOrEqual(MAZE_WALL_FLOOD_BOX.zMin);
     expect(ON_MAZE_WALL_POCKET.z).toBeLessThanOrEqual(MAZE_WALL_FLOOD_BOX.zMax);
-    // NOT the origin cell, which floodFrom seeds unconditionally: a cell 100
-    // yards out proves the flood actually travelled before the wall stopped it.
-    expect(MAZE_WALL_FLOOD.has(cellKey(-100, 0))).toBe(true);
+    // NOT the origin cell, which floodFrom seeds unconditionally: a cell 96
+    // yards out along the high street (plan r2 walled the town, and this flood
+    // reads bare ground, so it does not cross the brook by the bridge deck)
+    // proves the flood actually travelled before the wall stopped it.
+    expect(MAZE_WALL_FLOOD.has(cellKey(-110, -100))).toBe(true);
     expect(MAZE_WALL_FLOOD.has(cellKey(ON_MAZE_WALL_POCKET.x, ON_MAZE_WALL_POCKET.z))).toBe(false);
   });
 
@@ -862,11 +865,11 @@ describe('farm patch placement: every bed sits on ground a player can work', () 
   });
 
   it('the road arm rejects a point on the road, and nothing else would have', () => {
-    // The fixture is the Eastbrook north lane. It passes every other arm in
+    // The fixture is Eastbrook's high street (plan r2). It passes every other arm in
     // this file, which is the point: a road is dry, level, unblocked, in its
     // zone and reachable by construction, so this arm is the only one that can
     // see it.
-    const p = ON_THE_EASTBROOK_NORTH_LANE;
+    const p = ON_THE_EASTBROOK_HIGH_STREET;
     expect(roadDistance(p.x, p.z)).toBeLessThan(ROAD_MARGIN);
     expect(isDryLand(p.x, p.z)).toBe(true);
     expect(seaFreeboardAt(p.x, p.z)).toBeGreaterThanOrEqual(WATER_MARGIN);

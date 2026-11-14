@@ -12,31 +12,38 @@
     "station:station_eastbrook_apothecary": "station_alchemy",
     "station:station_eastbrook_toolworks": "station_workbench",
     "station:station_eastbrook_tannery": "station_tannery",
-    "npc:the_merchant": "svc_vendors",
-    "npc:trader_wilkes": "svc_vendors",
-    "npc:marshal_redbrook": "svc_noticeboard",
-    "npc:apothecary_lin": "station_alchemy",
-    "npc:herbalist_olvessa": "svc_apothecary",
-    "npc:brother_aldric": "svc_chapel",
+    "npc:the_merchant": "npc_the_merchant",
+    "npc:trader_wilkes": "npc_trader_wilkes",
+    "npc:marshal_redbrook": "npc_marshal_redbrook",
+    "npc:apothecary_lin": "npc_apothecary_lin",
+    "npc:herbalist_olvessa": "npc_herbalist_olvessa",
+    "npc:brother_aldric": "npc_brother_aldric",
     "npc:npc_church_order_quartermaster": "svc_chapel",
     "npc:historian_orwin": "svc_chapel",
-    "npc:smith_haldren": "svc_smithy",
-    "npc:fisherman_brandt": "gate_west",
-    "npc:foreman_odell": "svc_crafting",
-    "npc:carpenter_pella": "svc_crafting",
+    "npc:smith_haldren": "npc_smith_haldren",
+    "npc:fisherman_brandt": "npc_fisherman_brandt",
+    "npc:foreman_odell": "npc_foreman_odell",
+    "npc:carpenter_pella": "npc_carpenter_pella",
     "npc:bursar_fernando": "svc_bank",
     "npc:eastbrook_vault_keeper": "svc_bank",
     "npc:card_master": "svc_inn",
-    "npc:innkeeper_jorren": "svc_inn",
+    "npc:innkeeper_jorren": "npc_innkeeper_jorren",
     "npc:chronicler_saul": "svc_mailbox",
-    "npc:forgemistress_darva": "station_forge",
-    "npc:cook_marlow": "svc_inn",
-    "npc:weaver_ottilie": "station_loom",
-    "npc:tinker_gizzel": "station_workbench",
-    "npc:tanner_tamsin": "station_tannery",
+    "npc:forgemistress_darva": "npc_forgemistress_darva",
+    "npc:cook_marlow": "npc_cook_marlow",
+    "npc:weaver_ottilie": "npc_weaver_ottilie",
+    "npc:tinker_gizzel": "npc_tinker_gizzel",
+    "npc:tanner_tamsin": "npc_tanner_tamsin",
     "npc:fury": "svc_guardpost",
-    "npc:gravekeeper_holven": "lm_graveyardknoll",
-    "camp:vale_bandit@79,25": "camp_banditcamp_muster"
+    "npc:gravekeeper_holven": "npc_gravekeeper_holven",
+    "camp:vale_bandit@79,25": "camp_banditcamp_muster",
+    "npc:farmer_jessica": "npc_farmer_jessica",
+    "npc:drillmaster_hale": "npc_drillmaster_hale",
+    "camp:culvert_rat@-109,-98": "camp_farm_rats",
+    "camp:orchard_boar@71,-143": "camp_orchard",
+    "camp:gravestirred_fieldhand@77,-125": "lm_graveyardknoll",
+    "camp:wild_boar@116,-74": "camp_boar_thickets",
+    "camp:forest_wolf@0,-176": "camp_south_meadow"
   },
   "lots": {
     "eastbrook_terrace_west": "lot_larkspur",
@@ -51,11 +58,20 @@
     "eastbrook_quay_cottage": "lot_cobbler"
   },
   "nodes": {
-    "herb_eastbrook_1": { "x": 54, "z": 96 },
-    "herb_eastbrook_2": "herb_ebv_13",
-    "herb_eastbrook_3": { "x": -112, "z": 12 },
+    "herb_eastbrook_1": {
+      "x": 54,
+      "z": 96
+    },
+    "herb_eastbrook_2": "herb_ebv_19",
+    "herb_eastbrook_3": {
+      "x": -112,
+      "z": 12
+    },
     "herb_eastbrook_4": "herb_ebv_26",
-    "herb_eastbrook_5": { "x": 94, "z": -48 },
+    "herb_eastbrook_5": {
+      "x": 94,
+      "z": -48
+    },
     "herb_eastbrook_6": "berry_ebv_01"
   },
   "objectGroups": [
@@ -89,24 +105,38 @@
       "items": ["c1_disturbed_grave"]
     },
     {
-      "from": { "x": 45.7, "z": -117.7 },
-      "to": { "x": 150, "z": -114 },
+      "from": {
+        "x": 45.7,
+        "z": -117.7
+      },
+      "to": {
+        "x": 150,
+        "z": -114
+      },
       "items": ["c1_name_stone", "c1_unlit_grave_lamp"]
     },
     {
-      "from": { "x": -90, "z": -54 },
-      "to": { "x": -211, "z": 97 },
+      "from": {
+        "x": -90,
+        "z": -54
+      },
+      "to": {
+        "x": -211,
+        "z": 97
+      },
       "items": ["c1_quay_inspection_post", "c2_dry_cargo_crate", "c2_cargo_mark", "c2_jetty_post"]
     }
   ],
-  "campFollowers": { "supply_crate": "vale_bandit" },
+  "campFollowers": {
+    "supply_crate": "vale_bandit"
+  },
   "searchRadius": {
     "npc": 16,
     "object": 24,
     "camp": 110,
     "station": 8,
     "service": 8,
-    "node": 12,
+    "node": 24,
     "monument": 30
   },
   "npcSpacing": 2.2,

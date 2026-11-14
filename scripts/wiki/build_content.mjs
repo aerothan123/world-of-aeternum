@@ -771,8 +771,10 @@ const craftNameById = (id) => {
   return def.name;
 };
 const zoneById = (zoneId) => ZONES.find((z) => z.id === zoneId);
-const hubNameForZ = (zv) => {
-  const z = ZONES.find((zz) => zv >= zz.zMin && zv <= zz.zMax);
+// By the zone a spot stands in (zoneAt: rects, columns and a zone's annexes), not by
+// its z band alone: Eastbrook Vale's south land lies south of the vale's own band.
+const hubNameAt = (pos) => {
+  const z = zoneAt(pos.x, pos.z);
   return z?.hub?.name ?? z?.name ?? '';
 };
 const pct = (fraction) => Math.round(fraction * 10000) / 100;
@@ -1007,8 +1009,7 @@ const profCrafts = profRing
 const toolVendors = (itemId) => {
   const out = [];
   for (const npc of Object.values(NPCS)) {
-    if (npc.vendorItems?.includes(itemId))
-      out.push({ name: npc.name, hub: hubNameForZ(npc.pos.z) });
+    if (npc.vendorItems?.includes(itemId)) out.push({ name: npc.name, hub: hubNameAt(npc.pos) });
   }
   return out;
 };
@@ -1343,7 +1344,7 @@ const workOrders = Object.values(QUESTS)
       id: q.id,
       name: q.name,
       master: npc?.name ?? '',
-      hub: npc ? hubNameForZ(npc.pos.z) : '',
+      hub: npc ? hubNameAt(npc.pos) : '',
       material: itemName(obj.itemId),
       count: obj.count,
       coinCopper: q.copperReward ?? 0,

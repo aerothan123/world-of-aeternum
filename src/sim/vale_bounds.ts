@@ -34,25 +34,44 @@ import {
   PLAYER_START,
   QUESTS,
   ZONES,
+  zoneAt,
 } from './data';
 import { displacePlayer } from './displacement';
+import { EBV2_FIELD_GRID } from './eastbrook_v2/field.generated';
 import { FERRY_BELL_OBJECT_ID } from './interactions/ferry_bell';
 import { dungeonDoorPos, type ObjectMoves } from './moved_objects';
 import type { SimContext } from './sim_context';
-import type { Entity } from './types';
+import { type Entity, REALM_BUILDER_MONUMENT_TEMPLATE_ID } from './types';
 
 const VALE_ZONE = ZONES.find((zone) => zone.id === 'eastbrook_vale');
 if (!VALE_ZONE || VALE_ZONE.xMin === undefined || VALE_ZONE.xMax === undefined) {
   throw new Error('vale_bounds: the eastbrook_vale zone rect is missing');
 }
 
-/** The vale slot (server yards): the ground the v2 Unreal level draws. */
+/** How far inside the design field's own edge the play area stops (the import's
+ *  edge band, data/eastbrook_v2/import_config.json). */
+const FIELD_EDGE_BAND = 4;
+
+/** The vale slot (server yards): the ground the v2 Unreal level draws. It reaches
+ *  south past the zone rect when the design field does (owner, 2026-11: the land
+ *  south of Eastbrook was extended out over the old island, over what was the
+ *  Kindlemoor's northern band on the old map), so a character can walk the new
+ *  south meadow down to its shore. */
 export const VALE_PLAY_AREA = {
   xMin: VALE_ZONE.xMin,
   xMax: VALE_ZONE.xMax,
-  zMin: VALE_ZONE.zMin,
+  zMin: Math.min(VALE_ZONE.zMin, EBV2_FIELD_GRID.z0 + FIELD_EDGE_BAND),
   zMax: VALE_ZONE.zMax,
 } as const;
+
+/** Whether a place belongs to the vale's own content: inside the play area and,
+ *  south of the zone rect, still the vale zone. The old map's content authored in
+ *  the band the south meadow now covers (the Kindlemoor's north) is not the vale's,
+ *  so it stays retired, its quests stay blocked and its doors stay shut. */
+function isValeSpot(x: number, z: number): boolean {
+  if (!isInValePlayArea(x, z)) return false;
+  return z >= VALE_ZONE!.zMin || zoneAt(x, z).id === VALE_ZONE!.id;
+}
 
 /** Where a new character starts, and where every retired save resumes: the v2
  *  design's own player start at the foot of the south lane into Eastbrook
@@ -137,7 +156,7 @@ export function valeGraveyards<T extends { x: number; z: number }>(
   graveyards: readonly T[],
 ): readonly T[] {
   if (!valeOnlyActive(cfg)) return graveyards;
-  const inside = graveyards.filter((g) => isInValePlayArea(g.x, g.z));
+  const inside = graveyards.filter((g) => isValeSpot(g.x, g.z));
   return inside.length > 0 ? inside : graveyards;
 }
 
@@ -153,7 +172,7 @@ export function valeDungeonOpen(
   const dungeon = DUNGEONS[dungeonId];
   if (!dungeon || dungeon.overworldDoor === false) return false;
   const door = dungeonDoorPos(objectMoves, dungeon);
-  return isInValePlayArea(door.x, door.z);
+  return isValeSpot(door.x, door.z);
 }
 
 /** Whether a static world entity belongs to the old map under the gate. */
@@ -161,7 +180,10 @@ export function isRetiredOldMapEntity(e: Entity): boolean {
   if (e.kind === 'player') return false;
   if (!isOverworld(e.pos.x)) return false;
   if (e.kind === 'object' && e.objectItemId === FERRY_BELL_OBJECT_ID) return true;
-  return !isInValePlayArea(e.pos.x, e.pos.z);
+  // The Realm Builder monument stands down in the vale for now (owner, 2026-11: no
+  // monument in the v2 town yet); its content and interaction stay for other hosts.
+  if (e.kind === 'object' && e.templateId === REALM_BUILDER_MONUMENT_TEMPLATE_ID) return true;
+  return !isValeSpot(e.pos.x, e.pos.z);
 }
 
 /** Drop the old map's static cast once the world is built. Returns the count. */
@@ -181,7 +203,7 @@ type Spot = { readonly x: number; readonly z: number };
 
 /** True when a place list is non-empty and every place lies off the vale. */
 function allOffVale(spots: readonly Spot[]): boolean {
-  return spots.length > 0 && spots.every((s) => !isInValePlayArea(s.x, s.z));
+  return spots.length > 0 && spots.every((s) => !isValeSpot(s.x, s.z));
 }
 
 function npcSpots(npcId: string): Spot[] {

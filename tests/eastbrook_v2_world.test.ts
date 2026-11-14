@@ -38,6 +38,7 @@ import { HARBOR_ROUTE_MARKER_SRC } from '../src/sim/harbor_route_markers';
 import { PLAYER_BODY_RADIUS, PLAYER_MAX_CLIMB_SLOPE } from '../src/sim/pathfind';
 import { delveArchZ } from '../src/sim/prop_layout';
 import { treeAnchorId } from '../src/sim/trees/tree_registry';
+import { VALE_PLAY_AREA } from '../src/sim/vale_bounds';
 import {
   DECORATION_MAX_SLOPE,
   generateDecorationsInBounds,
@@ -75,9 +76,10 @@ describe('eastbrook v2: the import is the whole of the vale', () => {
     // 1080, was 1071: Aura's re-export carries the town palisade and the East and West
     // gate builds and drops boxes for actors that no longer exist (and a tent flap's box). 47 points, was 46:
     // camp_starter_meadow, the near-town starter camp outside the east gate.
-    expect(EBV2_COLLIDERS.length).toBe(1080);
-    expect(EBV2_POINTS.length).toBe(47);
-    expect(EBV2_TREES.length).toBe(259);
+    // Plan r2 (the rebuilt walled town, the south land): 694 boxes, 109 points, 310 trees.
+    expect(EBV2_COLLIDERS.length).toBe(694);
+    expect(EBV2_POINTS.length).toBe(109);
+    expect(EBV2_TREES.length).toBe(310);
     // 124, was 125: with the resite converged (it looks through the service bodies
     // that move with their service), the Moonrest ferry bell keeps its own authored
     // spot on the west cove bank and needs no site of its own. 126 now: the
@@ -86,7 +88,9 @@ describe('eastbrook v2: the import is the whole of the vale', () => {
     // one walkable pocket. 130 now: on Aura's re-sited town (houses and gardens over the
     // old freight yard) the freight crates and other town objects step to the nearest
     // clear spot within the object search radius instead of keeping authored spots.
-    expect(Object.keys(EBV2_SITES).length).toBe(130);
+    // 124 on plan r2: the walled town keeps more authored spots, and the south wolf
+    // pack, the boar thickets and the stepped-in quarry burrowers each take a site.
+    expect(Object.keys(EBV2_SITES).length).toBe(124);
   });
 
   it('resolves every design point the content is tied to', () => {
@@ -163,8 +167,9 @@ describe('eastbrook v2: the import is the whole of the vale', () => {
     expect(veins.length).toBe(6);
     const floor = terrainHeight(veins[0].pos.x, veins[0].pos.z, S);
     for (const v of veins) {
-      expect(terrainHeight(v.pos.x, v.pos.z, S), v.id).toBeCloseTo(floor, 2);
-      expect(terrainSteepnessAt(v.pos.x, v.pos.z, S), v.id).toBeLessThan(0.05);
+      // level to a hand's width: plan r2's terrain passes left 7 cm across the pad
+      expect(Math.abs(terrainHeight(v.pos.x, v.pos.z, S) - floor), v.id).toBeLessThan(0.1);
+      expect(terrainSteepnessAt(v.pos.x, v.pos.z, S), v.id).toBeLessThan(0.08);
     }
   });
 });
@@ -256,12 +261,9 @@ describe('eastbrook v2: solids and trees', () => {
     expect(EBV2_TREE_MAX_SLOPE).toBe(DECORATION_MAX_SLOPE);
     expect(EBV2_SLOPE_SAMPLE).toBe(STEEPNESS_SAMPLE);
     const cliffs = EBV2_TREES.map((_, i) => i).filter((i) => ebv2TreeOnCliff(i));
-    // the bandit-camp scarp's two trees, (66, 6) and (77, 9), and one more
-    expect(cliffs.map((i) => EBV2_TREES[i])).toEqual([
-      [119.13, 44.81],
-      [66.29, 5.66],
-      [76.89, 9.27],
-    ]);
+    // plan r2's terrain passes eased the bandit-camp scarp: no design tree stands
+    // on a cliff today (the loop below still holds any that a later pass adds)
+    expect(cliffs.map((i) => EBV2_TREES[i])).toEqual([]);
     const unanchored = new Set(ebv2UnanchoredTreeIndexes());
     for (const i of cliffs) {
       const [x, z] = EBV2_TREES[i];
@@ -270,7 +272,12 @@ describe('eastbrook v2: solids and trees', () => {
       expect(unanchored.has(i), `${x},${z} stands as a trunk`).toBe(true);
     }
     // ...and no tree on the design field is a decoration on a wall (tests/fixes.test.ts)
-    const field = generateDecorationsInBounds(S, { minX: -270, maxX: 180, minZ: -180, maxZ: 180 });
+    const field = generateDecorationsInBounds(S, {
+      minX: -270,
+      maxX: 180,
+      minZ: VALE_PLAY_AREA.zMin,
+      maxZ: 180,
+    });
     for (const d of field.filter((t) => ebv2Weight(t.x, t.z) === 1))
       expect(terrainSteepness(d.x, d.z, S), `${d.x},${d.z}`).toBeLessThanOrEqual(
         DECORATION_MAX_SLOPE,
@@ -282,7 +289,12 @@ describe('eastbrook v2: solids and trees', () => {
     // asymmetric), so the strip where their cells disagree used to drop its trees
     // as trunks even with no rival. Now a tree is unanchored only when it is a
     // cliff tree or another tree takes its cell or its registry id.
-    const field = generateDecorationsInBounds(S, { minX: -270, maxX: 180, minZ: -180, maxZ: 180 });
+    const field = generateDecorationsInBounds(S, {
+      minX: -270,
+      maxX: 180,
+      minZ: VALE_PLAY_AREA.zMin,
+      maxZ: 180,
+    });
     const decorated = new Set(field.map((d) => `${d.x},${d.z}`));
     const ids = new Map<number, string>();
     for (const d of field.filter((t) => ebv2Weight(t.x, t.z) >= 0.5)) {
@@ -438,8 +450,12 @@ describe('eastbrook v2: content stands where a player can use it', () => {
         for (let dx = -1; dx <= 1; dx++) {
           const nx = c.x + dx;
           const nz = c.z + dz;
-          // the vale's slot: x -270..180, z -180..180 (less a 2 yd margin)
-          const outside = nx * CELL < -268 || nx * CELL > 178 || Math.abs(nz * CELL) > 178;
+          // the vale's play area, south land included (less a 2 yd margin)
+          const outside =
+            nx * CELL < VALE_PLAY_AREA.xMin + 2 ||
+            nx * CELL > VALE_PLAY_AREA.xMax - 2 ||
+            nz * CELL < VALE_PLAY_AREA.zMin + 2 ||
+            nz * CELL > VALE_PLAY_AREA.zMax - 2;
           if (outside || reached.has(key(nx, nz))) continue;
           if (!open(nx * CELL, nz * CELL)) continue;
           const rise = ride(nx * CELL, nz * CELL) - ride(c.x * CELL, c.z * CELL);

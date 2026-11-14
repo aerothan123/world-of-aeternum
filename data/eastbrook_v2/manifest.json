@@ -1,38 +1,40 @@
 {
   "note": "Written by scripts/eastbrook_v2/import_eastbrook_v2.ts. Do not edit by hand.",
   "source": {
-    "commit": "9ac3b1bf8430deeb765ee648b6037df3bb21166c",
+    "commit": "614a3c9677afadeee398ad5fe322f1e9389476ab",
     "files": {
-      "heightfield.json": "b4551c2194d49a825de922c47fd058e003b6087410d91239028e3a88122aae91",
-      "colliders.json": "c1da91021f948461ff9fe6c7dcec56bb4b59ab0c0a4e805a95270d871092f76e",
-      "points.json": "d10529a2eef6f3719dc4ce2d1c170c9d9011aa01a39949ac5b6bf439eecbc05c",
-      "nodes.json": "e05d59f518a96b3745612b6eebd62efe3bab6b33d65ac0d78c3e63a501a5dee2",
-      "roads.json": "10e7b1a835ef54fcfd6162acbbeb148a1c983a36722614c247a6834ac298c878"
+      "heightfield.json": "50455f4a029accad99dfbc3704962d81dad65ff4789735dcaeae342cbe04826d",
+      "colliders.json": "c305f7de807dab8ed9697f57143c6e091446cb20a73241a71b1febb788bde5df",
+      "points.json": "61d6333e3dcb5de3dc9030152bbcc0c5e67d279ba9a36b00362930810d13c0c8",
+      "nodes.json": "a322b94218e6b6c368e08fcd1d142e63f9400f2487f238a3f51c162547c6ef85",
+      "roads.json": "6a8a6d951da9041962c9b0a23ce0e4f400ee6102f706f75e968a9256ed6941ce"
     }
   },
   "counts": {
-    "fieldCells": 162811,
-    "waterCells": 28570,
-    "meanWaterSurface": 4.2,
-    "colliders": 1080,
+    "fieldCells": 280071,
+    "waterCells": 108793,
+    "meanWaterSurface": 4.04,
+    "colliders": 694,
     "collidersSkipped": {
       "outside": 0,
-      "overhead": 44,
-      "flat": 73,
+      "overhead": 8,
+      "flat": 91,
       "treeTrunk": 0,
       "nodeBody": 0,
       "serviceProp": 1,
-      "openFrame": 4
+      "openFrame": 0
     },
-    "points": 47,
+    "points": 109,
     "nodes": {
-      "ore": 11,
-      "herb": 20,
-      "berry": 12,
+      "ore": 17,
+      "herb": 31,
+      "berry": 18,
       "fishing": 5
     },
-    "trees": 259,
-    "nodesOutsideSlot": {},
-    "roads": 15
+    "trees": 310,
+    "nodesOutsideSlot": {
+      "tree": 1
+    },
+    "roads": 17
   }
 }

@@ -16,6 +16,7 @@ import { CAMPS, MOBS, NPCS, PLAYER_START, QUESTS, zoneAt } from '../src/sim/data
 import { onMobKilledForQuests } from '../src/sim/quests/quest_credit';
 import { resolveSavedPosExit, savedZoneId } from '../src/sim/saved_pos_exit';
 import { Sim } from '../src/sim/sim';
+import { REALM_BUILDER_MONUMENT_TEMPLATE_ID } from '../src/sim/types';
 import {
   distanceOutsideVale,
   isInValePlayArea,
@@ -169,6 +170,13 @@ describe('vale-only world', () => {
       true,
     );
     expect(gated.enterDungeon('sunken_bastion', gated.playerId)).toBe(false);
+  });
+
+  it('stands the Realm Builder monument down in the vale (owner: no monument for now)', () => {
+    const monuments = [...gated.entities.values()].filter(
+      (e) => e.kind === 'object' && e.templateId === REALM_BUILDER_MONUMENT_TEMPLATE_ID,
+    );
+    expect(monuments).toEqual([]);
   });
 
   it('spawns the starter wolf meadow: level 1 to 2 wolves on the ground', () => {

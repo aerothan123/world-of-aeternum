@@ -273,7 +273,16 @@ export const CHAPTER_ONE_CAMPS: CampDef[] = [
   { mobId: 'orchard_boar', center: { x: 71, z: -143 }, radius: 8, count: 4, offStream: true },
   { mobId: 'veiled_rite_tender', center: { x: 107, z: -41 }, radius: 5, count: 3, offStream: true },
   { mobId: 'culvert_rat', center: { x: -109, z: -98 }, radius: 7, count: 5, offStream: true },
-  { mobId: 'quarry_burrower', center: { x: 5, z: 175 }, radius: 7, count: 4, offStream: true },
+  // Stepped 10 yd south off the vale's north edge (plan r2): at z 175 the disc hung
+  // over the zone seam, so the v2 resite could not move it and a slot stood blocked.
+  { mobId: 'quarry_burrower', center: { x: 5, z: 165 }, radius: 7, count: 4, offStream: true },
+  // The south meadow pack (Eastbrook Vale plan r2): a second easy wolf ground on
+  // the land south of town, a short walk from where a new character starts.
+  // Authored just inside the core's south edge (a point south of z -180 would be
+  // moved by the frontier spread); the v2 resite stands it on the design's
+  // camp_south_meadow point (data/eastbrook_v2/sites_config.json anchors).
+  // Appended last, so every camp above keeps its place in the table.
+  { mobId: 'forest_wolf', center: { x: 0, z: -176 }, radius: 26, count: 5, offStream: true },
 ];
 
 // ---------------------------------------------------------------------------

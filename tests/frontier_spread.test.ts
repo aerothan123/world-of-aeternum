@@ -79,6 +79,9 @@ describe('frontier spread', () => {
       // a camp authored in the frontier lands in a frontier zone after the spread
       const authored = unspreadPoint(camp.center.x, camp.center.z);
       if (!inFrontierRegion(authored.x, authored.z)) continue;
+      // not a frontier camp at all: a vale camp the v2 resite stood on the vale's own
+      // land south of z -180 (zone1.ts ZONE1_ZONE.annexes), authored in the core
+      if (zoneAt(camp.center.x, camp.center.z).id === 'eastbrook_vale') continue;
       expect(FRONTIER_ZONE_IDS.has(zoneAt(camp.center.x, camp.center.z).id), camp.mobId).toBe(true);
     }
     expect(Object.keys(NPCS).length).toBeGreaterThan(0);

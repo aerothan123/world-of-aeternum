@@ -7,6 +7,7 @@ import { ebv2Point } from '../src/sim/eastbrook_v2';
 import { PLAYER_BODY_RADIUS, PLAYER_MAX_CLIMB_SLOPE } from '../src/sim/pathfind';
 import { Sim } from '../src/sim/sim';
 import { DT, xpForLevel } from '../src/sim/types';
+import { VALE_PLAY_AREA } from '../src/sim/vale_bounds';
 import { groundHeight, isInWaterBody, WATER_LEVEL, waterLevelAt } from '../src/sim/world';
 import { WORLD_SEED as S } from '../src/sim/world_seed';
 import { EBV2_INN, ebv2InnDoorstepCandidates } from './helpers/ebv2_inn';
@@ -64,8 +65,12 @@ const REACHED = (() => {
       for (let dx = -1; dx <= 1; dx++) {
         const nx = c.x + dx;
         const nz = c.z + dz;
-        // the vale's slot: x -270..180, z -180..180 (less a 2 yd margin)
-        const outside = nx * CELL < -268 || nx * CELL > 178 || Math.abs(nz * CELL) > 178;
+        // the vale's play area, south land included (less a 2 yd margin)
+        const outside =
+          nx * CELL < VALE_PLAY_AREA.xMin + 2 ||
+          nx * CELL > VALE_PLAY_AREA.xMax - 2 ||
+          nz * CELL < VALE_PLAY_AREA.zMin + 2 ||
+          nz * CELL > VALE_PLAY_AREA.zMax - 2;
         if (outside || reached.has(key(nx, nz))) continue;
         if (!open(nx * CELL, nz * CELL)) continue;
         const rise = ride(nx * CELL, nz * CELL) - ride(c.x * CELL, c.z * CELL);
@@ -89,7 +94,8 @@ function reachable(x: number, z: number): boolean {
 
 describe('eastbrook v2: every giver and service is reachable on foot from the start', () => {
   it('starts at the approved v2 spawn', () => {
-    expect(PLAYER_START).toEqual({ x: -16, z: -158 });
+    // plan r2: just inside the south gate, facing up Gate Street
+    expect(PLAYER_START).toEqual({ x: -17, z: -163 });
     expect(REACHED.size).toBeGreaterThan(1000);
   });
 
@@ -239,8 +245,11 @@ describe('eastbrook v2: givers keep their own ground', () => {
     // The v2 equivalent of the old civic-square spread: the zone hub is the
     // plaza (the market stalls, mailbox and notice board), and the town's
     // givers stand round it rather than piled at its middle.
+    // Plan r2 walls the town and stands each giver at a shopfront or post along its
+    // streets, so "round the plaza" is the walled town's reach, not the hub disc.
+    const TOWN_REACH = 70;
     const plaza = VALE_GIVERS.filter(
-      (n) => Math.hypot(n.pos.x - PLAZA.x, n.pos.z - PLAZA.z) <= PLAZA.radius,
+      (n) => Math.hypot(n.pos.x - PLAZA.x, n.pos.z - PLAZA.z) <= TOWN_REACH,
     );
     expect(plaza.length).toBeGreaterThanOrEqual(6);
     for (const id of ['marshal_redbrook', 'trader_wilkes'])

@@ -40,9 +40,9 @@ const FARMERS: readonly {
     id: 'farmer_jessica',
     patchId: 'patch_eastbrook',
     zoneId: 'eastbrook_vale',
-    // Eastbrook Vale v2: her v2 design site (sites.generated.ts
-    // npc:farmer_jessica), 1.5 yd north of her old seat (-15.5, -81.5).
-    seat: { x: -15.5, z: -80 },
+    // Eastbrook Vale plan r2: her design site at the farm south of town
+    // (sites.generated.ts npc:farmer_jessica), beside the moved allotment beds.
+    seat: { x: -55.34, z: -218.25 },
   },
   {
     id: 'farmer_teasel',

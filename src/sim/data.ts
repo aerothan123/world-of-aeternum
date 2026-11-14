@@ -1470,9 +1470,28 @@ export function zoneXBounds(zone: ZoneDef): [number, number] {
 // RESOLVED list's northmost zone (append order stopped meaning stack
 // order when the first column landed), so a custom map clamps to its own
 // north end; on shipped hosts that reduce sees ZONES.
+// The zones of a list that claim ground outside their own rect (ZoneDef.annexes),
+// found once per list: zoneAt is hot and nearly every list has none.
+const annexedZones = new WeakMap<readonly ZoneDef[], readonly ZoneDef[]>();
+function annexOwner(zones: readonly ZoneDef[], x: number, z: number): ZoneDef | null {
+  let owners = annexedZones.get(zones);
+  if (owners === undefined) {
+    owners = zones.filter((zone) => zone.annexes !== undefined && zone.annexes.length > 0);
+    annexedZones.set(zones, owners);
+  }
+  for (const zone of owners) {
+    for (const a of zone.annexes as NonNullable<ZoneDef['annexes']>) {
+      if (x >= a.west && x < a.east && z >= a.south && z < a.north) return zone;
+    }
+  }
+  return null;
+}
+
 export function zoneAt(x: number, z: number): ZoneDef {
   const active = getActiveWorldContent().zones;
   const zones = active.length > 0 ? active : BUILTIN_WORLD.zones;
+  const annexed = annexOwner(zones, x, z);
+  if (annexed !== null) return annexed;
   let fallback: ZoneDef | null = null;
   for (const zone of zones) {
     if (z >= zone.zMax) continue;
@@ -1512,6 +1531,8 @@ export function activeZoneAt(x: number, z: number): ZoneDef {
 // active world content so an editor play-test map can reshape lookups): a
 // custom play-test map's zones never redefine world policy.
 export function zoneContaining(x: number, z: number): ZoneDef | null {
+  const annexed = annexOwner(ZONES, x, z);
+  if (annexed !== null) return annexed;
   for (const zone of ZONES) {
     if (z < zone.zMin || z >= zone.zMax) continue;
     const x0 = zone.xMin ?? STRIP_MIN_X;

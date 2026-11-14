@@ -12,13 +12,13 @@
 import { isBuiltinWorldActive } from '../data';
 
 export const EBV2_BROOK_BRIDGE = {
-  x: -18,
-  z0: -44,
-  z1: -28,
+  x: -17,
+  z0: -34.5,
+  z1: -21.5,
   halfWidth: 2.2,
-  y0: -1.79,
-  y1: -2.15,
-  arch: 0.6,
+  y0: 1.62,
+  y1: 1.9,
+  arch: 0,
 } as const;
 
 /** The deck top under (x, z), or -Infinity off the deck (and off the built-in world). */

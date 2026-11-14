@@ -168,6 +168,19 @@ export const ZONE1_ZONE: ZoneDef = {
   // Still a strip zone: it spans the whole strip, so terrain shaping is unchanged.
   xMin: -270,
   xMax: 180,
+  // The v2 design's land runs on south of the rect as one peninsula (the south
+  // meadow, the farm, the boar thickets), so that ground is the vale's too: camps
+  // and people stand on it and the map names it Eastbrook Vale. Lookup only
+  // (ZoneDef.annexes): zMin stays -180, so the strip's band cascades and the old
+  // map's ground do not move. The second rect is the peninsula's narrow tip; both
+  // stop short of the old map's Kindlemoor pieces authored in this band (the
+  // fuelless fires and peatfire wisps west of x -116, the peat stack at z -435.5,
+  // the two wardens east of x -10), which stay the Kindlemoor's and stay retired
+  // on a vale-only host (vale_bounds.ts isValeSpot).
+  annexes: [
+    { west: -270, east: 180, south: -380, north: -180 },
+    { west: -110, east: -50, south: -430, north: -380 },
+  ],
   levelRange: [1, 7],
   biome: 'vale',
   hub: { x: -14, z: -100, radius: TOWN_RADIUS, name: 'Eastbrook' },
@@ -180,7 +193,9 @@ export const ZONE1_ZONE: ZoneDef = {
     // pulled off the causeway's latitude: both labels sat at z -46 and the
     // world map drew them on the same line, overlapping
     // and again with the hub safe zone pass (2026-11) to the far west downs
-    { x: 114, z: -66, label: 'Boar Meadow', id: 'boar_meadow' },
+    // plan r2: the boars moved to the thickets on the south land, so the label
+    // comes off the map; the record stays for the deed marks keyed on its id
+    { x: 114, z: -66, label: 'Boar Meadow', id: 'boar_meadow', hideOnMap: true },
     // on the lake's east shore (Eastbrook Vale v2: the design's lake keeps its
     // place and size, so the label stands on the dry bank a visitor reaches)
     { x: -56, z: 88, label: 'Mirror Lake', id: 'mirror_lake' },
@@ -1665,10 +1680,11 @@ export const ZONE1_QUEST_ORDER = [
   'q_wolves',
   'q_boars',
   'q_spiders',
-  'q_greyjaw',
   'q_murlocs',
   'q_supplies',
   'q_bandits',
+  // owner, plan r2: the level 4 Old Wolf comes after the level 3 quests
+  'q_greyjaw',
   'q_mine',
   'q_ringleader',
   'q_silence_the_call',
