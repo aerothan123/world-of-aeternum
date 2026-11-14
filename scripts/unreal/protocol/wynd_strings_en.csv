@@ -8529,6 +8529,10 @@ entities.npcs.widow_tansy.title,Candlewright of Gibbetmere
 entities.npcs.wisp_maze_keeper.greeting,"Thieves hid their stolen gold all through my maze, and the shadows guard it now. Recover every coin purse. Avoid the guardians, or take a radiant wisp to banish them. Three lost lives return you to the entrance, but the purses you gathered remain safe."
 entities.npcs.wisp_maze_keeper.name,Keeper Liora
 entities.npcs.wisp_maze_keeper.title,Warden of the Hedge Maze
+entities.quests.c1_00_meadow_wolves.completion,"Five fewer wolves, and you came back walking. That is a fine start. Brother Aldric keeps the chapel just up the road, and he likes to know every new face in Eastbrook. Go and let him put a name to yours."
+entities.quests.c1_00_meadow_wolves.objectives.0.label,Forest Wolf slain
+entities.quests.c1_00_meadow_wolves.text,"Fresh off the south road, and still standing. Good. The wolves have come down out of the woods into the river meadow east of town, and they snap at anyone slower than they are. Thin out 5 Forest Wolves there, {playerName}, then come back and show me the Vale still has teeth of its own."
+entities.quests.c1_00_meadow_wolves.title,Teeth in the Meadow
 entities.quests.c1_01_arrival.completion,"There's bread in that bundle and a blanket without too many holes. Sit a moment, then we'll work out what brought your boat onto the rocks."
 entities.quests.c1_01_arrival.objectives.0.label,Dry Supply Bundle
 entities.quests.c1_01_arrival.objectives.1.label,Broken Lifeboat inspected
@@ -8960,7 +8964,7 @@ entities.quests.q_bastion_door.text,"The Sunken Bastion, a knight's hold that dr
 entities.quests.q_bastion_door.title,The Sunken Bastion
 entities.quests.q_boars.completion,"Ah, fine bristly hides! These will fetch a good price."
 entities.quests.q_boars.objectives.0.label,Bristly Boar Hide
-entities.quests.q_boars.text,"Boar hide makes the finest travel packs, and the meadows northwest of town are crawling with the beasts. Bring me 5 Bristly Boar Hides and I will make it worth your time."
+entities.quests.q_boars.text,"Boar hide makes the finest travel packs, and the thickets south of town, down the road past the farm, are crawling with the beasts. Bring me 5 Bristly Boar Hides and I will make it worth your time."
 entities.quests.q_boars.title,Bristly Boar Hides
 entities.quests.q_breaking_the_seal.completion,They burn blue and clean: the mountain remembers its old oath. With these I can unbind the gate for us alone.
 entities.quests.q_breaking_the_seal.objectives.0.label,Blessed Embers

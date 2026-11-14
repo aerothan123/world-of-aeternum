@@ -16,7 +16,7 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -50,62 +50,62 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 208.771,
-            "my": 377.424
+            "mx": 219.91,
+            "my": 426.394
           }
         ],
         "questAreas": [
           {
-            "mx": 230.969,
-            "my": 236.658,
-            "radius": 36.978,
+            "mx": 187.164,
+            "my": 365.454,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 191.147,
-            "my": 196.836,
-            "radius": 34.133,
+            "mx": 219.91,
+            "my": 426.394,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 339.058,
-            "my": 424.391,
-            "radius": 27.307,
+            "mx": 257.661,
+            "my": 386.992,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 202.65,
-            "my": 343.006,
+            "mx": 236.897,
+            "my": 79.976,
+            "radius": 20.682,
+            "numbers": [
+              2
+            ]
+          },
+          {
+            "mx": 210.034,
+            "my": 388.892,
             "radius": 6.827,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 208.771,
-            "my": 377.424,
-            "radius": 6.827,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 209.647,
-            "my": 366.16,
+            "mx": 166.104,
+            "my": 365.636,
             "radius": 6.827,
             "numbers": [
               2
@@ -122,52 +122,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 216.178,
-            "my": 369.778
+            "mx": 236.658,
+            "my": 381.611
           },
           {
             "kind": "noticeboard",
-            "mx": 215.04,
-            "my": 379.108
+            "mx": 211.627,
+            "my": 381.611
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 202.402,
-            "my": 349.176
+            "mx": 147.57,
+            "my": 365.796
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 242.199,
-            "my": 358.172
+            "mx": 266.24,
+            "my": 366.592
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 202.012,
-            "my": 345.714
+            "mx": 174.876,
+            "my": 373.874
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 203.173,
-            "my": 349.98
+            "mx": 186.254,
+            "my": 373.305
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 201.842,
-            "my": 341.902
+            "mx": 172.601,
+            "my": 365.227
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 206.165,
-            "my": 340.196
+            "mx": 106.61,
+            "my": 375.012
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 229.262,
-            "my": 348.729
+            "mx": 279.893,
+            "my": 499.898
           }
         ]
       }
@@ -185,7 +185,7 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -219,62 +219,62 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 208.771,
-            "my": 377.424
+            "mx": 219.91,
+            "my": 426.394
           }
         ],
         "questAreas": [
           {
-            "mx": 230.969,
-            "my": 236.658,
-            "radius": 36.978,
+            "mx": 187.164,
+            "my": 365.454,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 191.147,
-            "my": 196.836,
-            "radius": 34.133,
+            "mx": 219.91,
+            "my": 426.394,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 339.058,
-            "my": 424.391,
-            "radius": 27.307,
+            "mx": 257.661,
+            "my": 386.992,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 202.65,
-            "my": 343.006,
+            "mx": 236.897,
+            "my": 79.976,
+            "radius": 20.682,
+            "numbers": [
+              2
+            ]
+          },
+          {
+            "mx": 210.034,
+            "my": 388.892,
             "radius": 6.827,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 208.771,
-            "my": 377.424,
-            "radius": 6.827,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 209.647,
-            "my": 366.16,
+            "mx": 166.104,
+            "my": 365.636,
             "radius": 6.827,
             "numbers": [
               2
@@ -291,52 +291,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 216.178,
-            "my": 369.778
+            "mx": 236.658,
+            "my": 381.611
           },
           {
             "kind": "noticeboard",
-            "mx": 215.04,
-            "my": 379.108
+            "mx": 211.627,
+            "my": 381.611
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 202.402,
-            "my": 349.176
+            "mx": 147.57,
+            "my": 365.796
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 242.199,
-            "my": 358.172
+            "mx": 266.24,
+            "my": 366.592
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 202.012,
-            "my": 345.714
+            "mx": 174.876,
+            "my": 373.874
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 203.173,
-            "my": 349.98
+            "mx": 186.254,
+            "my": 373.305
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 201.842,
-            "my": 341.902
+            "mx": 172.601,
+            "my": 365.227
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 206.165,
-            "my": 340.196
+            "mx": 106.61,
+            "my": 375.012
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 229.262,
-            "my": 348.729
+            "mx": 279.893,
+            "my": 499.898
           }
         ]
       }
@@ -354,7 +354,7 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -388,54 +388,54 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 248.013,
-            "my": 242.847
+            "mx": 270.29,
+            "my": 340.787
           }
         ],
         "questAreas": [
           {
-            "mx": 292.409,
-            "my": -38.684,
-            "radius": 73.956,
+            "mx": 204.8,
+            "my": 218.908,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 508.587,
-            "my": 336.782,
-            "radius": 54.613,
+            "mx": 270.29,
+            "my": 340.787,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 235.77,
-            "my": 174.012,
+            "mx": 345.793,
+            "my": 261.985,
+            "radius": 13.653,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 250.539,
+            "my": 265.785,
             "radius": 13.653,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 248.013,
-            "my": 242.847,
-            "radius": 13.653,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 249.765,
-            "my": 220.319,
+            "mx": 162.679,
+            "my": 219.273,
             "radius": 13.653,
             "numbers": [
               2
@@ -446,52 +446,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 264.948,
-            "my": 225.434
+            "mx": 303.787,
+            "my": 251.221
           },
           {
             "kind": "noticeboard",
-            "mx": 260.551,
-            "my": 246.215
+            "mx": 253.724,
+            "my": 251.221
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 242.347,
-            "my": 193.422
+            "mx": 125.611,
+            "my": 219.591
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 314.869,
-            "my": 204.345
+            "mx": 362.951,
+            "my": 221.184
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 228.132,
-            "my": 173.064
+            "mx": 180.224,
+            "my": 235.748
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 236.817,
-            "my": 187.961
+            "mx": 204.98,
+            "my": 234.61
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 234.155,
-            "my": 171.804
+            "mx": 170.723,
+            "my": 213.504
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 242.802,
-            "my": 168.391
+            "mx": 43.691,
+            "my": 238.023
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 288.996,
-            "my": 185.458
+            "mx": 390.258,
+            "my": 493.796
           }
         ]
       }
@@ -509,7 +509,7 @@
         "pinged": true,
         "pingX": -27,
         "pingZ": -105,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -546,54 +546,54 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 248.013,
-            "my": 242.847
+            "mx": 270.29,
+            "my": 340.787
           }
         ],
         "questAreas": [
           {
-            "mx": 292.409,
-            "my": -38.684,
-            "radius": 73.956,
+            "mx": 204.8,
+            "my": 218.908,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 508.587,
-            "my": 336.782,
-            "radius": 54.613,
+            "mx": 270.29,
+            "my": 340.787,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 235.77,
-            "my": 174.012,
+            "mx": 345.793,
+            "my": 261.985,
+            "radius": 13.653,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 250.539,
+            "my": 265.785,
             "radius": 13.653,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 248.013,
-            "my": 242.847,
-            "radius": 13.653,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 249.765,
-            "my": 220.319,
+            "mx": 162.679,
+            "my": 219.273,
             "radius": 13.653,
             "numbers": [
               2
@@ -604,52 +604,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 264.948,
-            "my": 225.434
+            "mx": 303.787,
+            "my": 251.221
           },
           {
             "kind": "noticeboard",
-            "mx": 260.551,
-            "my": 246.215
+            "mx": 253.724,
+            "my": 251.221
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 242.347,
-            "my": 193.422
+            "mx": 125.611,
+            "my": 219.591
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 314.869,
-            "my": 204.345
+            "mx": 362.951,
+            "my": 221.184
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 228.132,
-            "my": 173.064
+            "mx": 180.224,
+            "my": 235.748
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 236.817,
-            "my": 187.961
+            "mx": 204.98,
+            "my": 234.61
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 234.155,
-            "my": 171.804
+            "mx": 170.723,
+            "my": 213.504
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 242.802,
-            "my": 168.391
+            "mx": 43.691,
+            "my": 238.023
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 288.996,
-            "my": 185.458
+            "mx": 390.258,
+            "my": 493.796
           }
         ]
       }
@@ -667,7 +667,7 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -701,46 +701,54 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 339.035,
-            "my": 242.847
+            "mx": 361.313,
+            "my": 340.787
           }
         ],
         "questAreas": [
           {
-            "mx": 383.431,
-            "my": -38.684,
-            "radius": 73.956,
+            "mx": 295.822,
+            "my": 218.908,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 326.793,
-            "my": 174.012,
+            "mx": 361.313,
+            "my": 340.787,
+            "radius": 13.653,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 436.816,
+            "my": 261.985,
+            "radius": 13.653,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 341.561,
+            "my": 265.785,
             "radius": 13.653,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 339.035,
-            "my": 242.847,
-            "radius": 13.653,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 340.787,
-            "my": 220.319,
+            "mx": 253.702,
+            "my": 219.273,
             "radius": 13.653,
             "numbers": [
               2
@@ -751,52 +759,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 355.97,
-            "my": 225.434
+            "mx": 394.809,
+            "my": 251.221
           },
           {
             "kind": "noticeboard",
-            "mx": 351.573,
-            "my": 246.215
+            "mx": 344.747,
+            "my": 251.221
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 333.369,
-            "my": 193.422
+            "mx": 216.633,
+            "my": 219.591
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 405.891,
-            "my": 204.345
+            "mx": 453.973,
+            "my": 221.184
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 319.154,
-            "my": 173.064
+            "mx": 271.246,
+            "my": 235.748
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 327.839,
-            "my": 187.961
+            "mx": 296.002,
+            "my": 234.61
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 325.177,
-            "my": 171.804
+            "mx": 261.745,
+            "my": 213.504
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 333.824,
-            "my": 168.391
+            "mx": 134.713,
+            "my": 238.023
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 380.018,
-            "my": 185.458
+            "mx": 481.28,
+            "my": 493.796
           }
         ]
       }
@@ -814,7 +822,7 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -841,38 +849,54 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 240.026,
-            "my": 195.561
+            "mx": 284.581,
+            "my": 391.441
           }
         ],
         "questAreas": [
           {
-            "mx": 215.541,
-            "my": 57.89,
+            "mx": 153.6,
+            "my": 147.684,
+            "radius": 27.307,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 284.581,
+            "my": 391.441,
+            "radius": 27.307,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 435.587,
+            "my": 233.836,
+            "radius": 27.307,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 245.077,
+            "my": 241.436,
             "radius": 27.307,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 240.026,
-            "my": 195.561,
-            "radius": 27.307,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 243.53,
-            "my": 150.505,
+            "mx": 69.359,
+            "my": 148.412,
             "radius": 27.307,
             "numbers": [
               2
@@ -883,54 +907,38 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 269.653,
-            "my": 164.978
+            "mx": 351.573,
+            "my": 212.309
           },
           {
             "kind": "noticeboard",
-            "mx": 265.102,
-            "my": 202.297
+            "mx": 251.449,
+            "my": 212.309
           }
         ],
         "stations": [
           {
-            "id": "station_eastbrook_forge",
-            "mx": 228.693,
-            "my": 96.711
-          },
-          {
             "id": "station_eastbrook_kitchens",
-            "mx": 373.737,
-            "my": 118.556
+            "mx": 469.902,
+            "my": 152.235
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 212.992,
-            "my": 68.722
+            "mx": 104.448,
+            "my": 181.362
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 217.634,
-            "my": 85.788
+            "mx": 149.959,
+            "my": 179.086
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 212.309,
-            "my": 44.476
-          },
-          {
-            "id": "station_eastbrook_tannery",
-            "mx": 236.604,
-            "my": 46.649
+            "mx": 95.346,
+            "my": 146.773
           }
         ],
-        "farmPatches": [
-          {
-            "id": "patch_eastbrook",
-            "mx": 321.991,
-            "my": 80.782
-          }
-        ]
+        "farmPatches": []
       }
     },
     {
@@ -946,7 +954,7 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -973,38 +981,54 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 422.07,
-            "my": 81.783
+            "mx": 466.625,
+            "my": 277.663
           }
         ],
         "questAreas": [
           {
-            "mx": 397.585,
-            "my": -55.888,
+            "mx": 335.644,
+            "my": 33.906,
+            "radius": 27.307,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 466.625,
+            "my": 277.663,
+            "radius": 27.307,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 617.631,
+            "my": 120.058,
+            "radius": 27.307,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 427.122,
+            "my": 127.659,
             "radius": 27.307,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 422.07,
-            "my": 81.783,
-            "radius": 27.307,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 425.574,
-            "my": 36.727,
+            "mx": 251.403,
+            "my": 34.634,
             "radius": 27.307,
             "numbers": [
               2
@@ -1014,17 +1038,38 @@
         "navigation": [],
         "services": [
           {
-            "kind": "mailbox",
-            "mx": 451.698,
-            "my": 51.2
-          },
-          {
             "kind": "noticeboard",
-            "mx": 447.147,
-            "my": 88.519
+            "mx": 433.493,
+            "my": 98.532
           }
         ],
-        "stations": [],
+        "stations": [
+          {
+            "id": "station_eastbrook_forge",
+            "mx": 177.266,
+            "my": 35.271
+          },
+          {
+            "id": "station_eastbrook_loom",
+            "mx": 286.492,
+            "my": 67.584
+          },
+          {
+            "id": "station_eastbrook_toolworks",
+            "mx": 332.004,
+            "my": 65.308
+          },
+          {
+            "id": "station_eastbrook_apothecary",
+            "mx": 277.39,
+            "my": 32.996
+          },
+          {
+            "id": "station_eastbrook_tannery",
+            "mx": 13.426,
+            "my": 72.135
+          }
+        ],
         "farmPatches": []
       }
     },
@@ -1032,8 +1077,8 @@
       "in": {
         "snapshot": "station",
         "zone": "eastbrook_vale",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 1,
         "panned": false,
         "cx": 0,
@@ -1041,7 +1086,7 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -1053,91 +1098,84 @@
         },
         "labels": true,
         "player": {
-          "mx": 212.764,
-          "my": 348.16
+          "mx": 154.396,
+          "my": 361.244
         },
         "ping": null,
         "party": [
           {
             "pid": 20,
-            "wx": -2,
-            "wz": -89,
-            "mx": 207.076,
-            "my": 357.262
+            "wx": 49.3,
+            "wz": -100.5,
+            "mx": 148.708,
+            "my": 370.347
           },
           {
             "pid": 21,
-            "wx": 23,
-            "wz": 59,
-            "mx": 178.631,
-            "my": 188.871
-          },
-          {
-            "pid": 22,
-            "wx": -267,
-            "wz": -171,
-            "mx": 508.587,
-            "my": 450.56
+            "wx": 74.3,
+            "wz": 47.5,
+            "mx": 120.263,
+            "my": 201.956
           }
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 208.771,
-            "my": 377.424
+            "mx": 219.91,
+            "my": 426.394
           }
         ],
         "questAreas": [
           {
-            "mx": 230.969,
-            "my": 236.658,
-            "radius": 36.978,
+            "mx": 187.164,
+            "my": 365.454,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 191.147,
-            "my": 196.836,
-            "radius": 34.133,
+            "mx": 219.91,
+            "my": 426.394,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 339.058,
-            "my": 424.391,
-            "radius": 27.307,
+            "mx": 257.661,
+            "my": 386.992,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 202.65,
-            "my": 343.006,
+            "mx": 236.897,
+            "my": 79.976,
+            "radius": 20.682,
+            "numbers": [
+              2
+            ]
+          },
+          {
+            "mx": 210.034,
+            "my": 388.892,
             "radius": 6.827,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 208.771,
-            "my": 377.424,
-            "radius": 6.827,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 209.647,
-            "my": 366.16,
+            "mx": 166.104,
+            "my": 365.636,
             "radius": 6.827,
             "numbers": [
               2
@@ -1154,52 +1192,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 216.178,
-            "my": 369.778
+            "mx": 236.658,
+            "my": 381.611
           },
           {
             "kind": "noticeboard",
-            "mx": 215.04,
-            "my": 379.108
+            "mx": 211.627,
+            "my": 381.611
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 202.402,
-            "my": 349.176
+            "mx": 147.57,
+            "my": 365.796
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 242.199,
-            "my": 358.172
+            "mx": 266.24,
+            "my": 366.592
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 202.012,
-            "my": 345.714
+            "mx": 174.876,
+            "my": 373.874
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 203.173,
-            "my": 349.98
+            "mx": 186.254,
+            "my": 373.305
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 201.842,
-            "my": 341.902
+            "mx": 172.601,
+            "my": 365.227
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 206.165,
-            "my": 340.196
+            "mx": 106.61,
+            "my": 375.012
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 229.262,
-            "my": 348.729
+            "mx": 279.893,
+            "my": 499.898
           }
         ]
       }
@@ -1208,16 +1246,16 @@
       "in": {
         "snapshot": "station",
         "zone": "eastbrook_vale",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 1,
         "panned": true,
-        "cx": 33,
-        "cz": -106,
+        "cx": 84.3,
+        "cz": -117.5,
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
@@ -1229,91 +1267,84 @@
         },
         "labels": true,
         "player": {
-          "mx": 212.764,
-          "my": 348.16
+          "mx": 154.396,
+          "my": 361.244
         },
         "ping": null,
         "party": [
           {
             "pid": 20,
-            "wx": -2,
-            "wz": -89,
-            "mx": 207.076,
-            "my": 357.262
+            "wx": 49.3,
+            "wz": -100.5,
+            "mx": 148.708,
+            "my": 370.347
           },
           {
             "pid": 21,
-            "wx": 23,
-            "wz": 59,
-            "mx": 178.631,
-            "my": 188.871
-          },
-          {
-            "pid": 22,
-            "wx": -267,
-            "wz": -171,
-            "mx": 508.587,
-            "my": 450.56
+            "wx": 74.3,
+            "wz": 47.5,
+            "mx": 120.263,
+            "my": 201.956
           }
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 208.771,
-            "my": 377.424
+            "mx": 219.91,
+            "my": 426.394
           }
         ],
         "questAreas": [
           {
-            "mx": 230.969,
-            "my": 236.658,
-            "radius": 36.978,
+            "mx": 187.164,
+            "my": 365.454,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 191.147,
-            "my": 196.836,
-            "radius": 34.133,
+            "mx": 219.91,
+            "my": 426.394,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 339.058,
-            "my": 424.391,
-            "radius": 27.307,
+            "mx": 257.661,
+            "my": 386.992,
+            "radius": 6.827,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 202.65,
-            "my": 343.006,
+            "mx": 236.897,
+            "my": 79.976,
+            "radius": 20.682,
+            "numbers": [
+              2
+            ]
+          },
+          {
+            "mx": 210.034,
+            "my": 388.892,
             "radius": 6.827,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 208.771,
-            "my": 377.424,
-            "radius": 6.827,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 209.647,
-            "my": 366.16,
+            "mx": 166.104,
+            "my": 365.636,
             "radius": 6.827,
             "numbers": [
               2
@@ -1330,52 +1361,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 216.178,
-            "my": 369.778
+            "mx": 236.658,
+            "my": 381.611
           },
           {
             "kind": "noticeboard",
-            "mx": 215.04,
-            "my": 379.108
+            "mx": 211.627,
+            "my": 381.611
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 202.402,
-            "my": 349.176
+            "mx": 147.57,
+            "my": 365.796
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 242.199,
-            "my": 358.172
+            "mx": 266.24,
+            "my": 366.592
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 202.012,
-            "my": 345.714
+            "mx": 174.876,
+            "my": 373.874
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 203.173,
-            "my": 349.98
+            "mx": 186.254,
+            "my": 373.305
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 201.842,
-            "my": 341.902
+            "mx": 172.601,
+            "my": 365.227
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 206.165,
-            "my": 340.196
+            "mx": 106.61,
+            "my": 375.012
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 229.262,
-            "my": 348.729
+            "mx": 279.893,
+            "my": 499.898
           }
         ]
       }
@@ -1384,8 +1415,8 @@
       "in": {
         "snapshot": "station",
         "zone": "eastbrook_vale",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 2,
         "panned": false,
         "cx": 0,
@@ -1393,15 +1424,15 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
         "region": {
-          "minX": -119.5,
-          "maxX": 105.5,
-          "minZ": -193.5,
-          "maxZ": 31.5
+          "minX": -68.2,
+          "maxX": 156.8,
+          "minZ": -205,
+          "maxZ": 20
         },
         "labels": true,
         "player": {
@@ -1412,70 +1443,62 @@
         "party": [
           {
             "pid": 20,
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 244.622,
             "my": 274.204
           }
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 248.013,
-            "my": 314.527
+            "mx": 387.026,
+            "my": 386.298
           }
         ],
         "questAreas": [
           {
-            "mx": 292.409,
-            "my": 32.996,
-            "radius": 73.956,
+            "mx": 321.536,
+            "my": 264.42,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 212.764,
-            "my": -46.649,
-            "radius": 68.267,
+            "mx": 387.026,
+            "my": 386.298,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 508.587,
-            "my": 408.462,
-            "radius": 54.613,
+            "mx": 462.529,
+            "my": 307.496,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 235.77,
-            "my": 245.692,
+            "mx": 367.275,
+            "my": 311.296,
             "radius": 13.653,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 248.013,
-            "my": 314.527,
-            "radius": 13.653,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 249.765,
-            "my": 291.999,
+            "mx": 279.415,
+            "my": 264.784,
             "radius": 13.653,
             "numbers": [
               2
@@ -1486,13 +1509,13 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 264.948,
-            "my": 297.114
+            "mx": 420.523,
+            "my": 296.732
           },
           {
             "kind": "noticeboard",
-            "mx": 260.551,
-            "my": 317.895
+            "mx": 370.46,
+            "my": 296.732
           }
         ],
         "stations": [
@@ -1503,61 +1526,55 @@
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 314.869,
-            "my": 276.025
+            "mx": 479.687,
+            "my": 266.695
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 228.132,
-            "my": 244.744
+            "mx": 296.96,
+            "my": 281.259
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 236.817,
-            "my": 259.641
+            "mx": 321.716,
+            "my": 280.121
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 234.155,
-            "my": 243.484
+            "mx": 287.459,
+            "my": 259.015
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 242.802,
-            "my": 240.071
+            "mx": 160.427,
+            "my": 283.534
           }
         ],
-        "farmPatches": [
-          {
-            "id": "patch_eastbrook",
-            "mx": 288.996,
-            "my": 257.138
-          }
-        ]
+        "farmPatches": []
       }
     },
     {
       "in": {
         "snapshot": "station",
         "zone": "eastbrook_vale",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 2,
         "panned": false,
         "cx": 0,
         "cz": 0,
         "pinged": true,
-        "pingX": -27,
-        "pingZ": -66,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "pingX": 24.299999999999997,
+        "pingZ": -77.5,
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
         "region": {
-          "minX": -119.5,
-          "maxX": 105.5,
-          "minZ": -193.5,
-          "maxZ": 31.5
+          "minX": -68.2,
+          "maxX": 156.8,
+          "minZ": -205,
+          "maxZ": 20
         },
         "labels": true,
         "player": {
@@ -1571,70 +1588,62 @@
         "party": [
           {
             "pid": 20,
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 244.622,
             "my": 274.204
           }
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 248.013,
-            "my": 314.527
+            "mx": 387.026,
+            "my": 386.298
           }
         ],
         "questAreas": [
           {
-            "mx": 292.409,
-            "my": 32.996,
-            "radius": 73.956,
+            "mx": 321.536,
+            "my": 264.42,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 212.764,
-            "my": -46.649,
-            "radius": 68.267,
+            "mx": 387.026,
+            "my": 386.298,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 508.587,
-            "my": 408.462,
-            "radius": 54.613,
+            "mx": 462.529,
+            "my": 307.496,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 235.77,
-            "my": 245.692,
+            "mx": 367.275,
+            "my": 311.296,
             "radius": 13.653,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 248.013,
-            "my": 314.527,
-            "radius": 13.653,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 249.765,
-            "my": 291.999,
+            "mx": 279.415,
+            "my": 264.784,
             "radius": 13.653,
             "numbers": [
               2
@@ -1645,13 +1654,13 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 264.948,
-            "my": 297.114
+            "mx": 420.523,
+            "my": 296.732
           },
           {
             "kind": "noticeboard",
-            "mx": 260.551,
-            "my": 317.895
+            "mx": 370.46,
+            "my": 296.732
           }
         ],
         "stations": [
@@ -1662,119 +1671,121 @@
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 314.869,
-            "my": 276.025
+            "mx": 479.687,
+            "my": 266.695
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 228.132,
-            "my": 244.744
+            "mx": 296.96,
+            "my": 281.259
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 236.817,
-            "my": 259.641
+            "mx": 321.716,
+            "my": 280.121
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 234.155,
-            "my": 243.484
+            "mx": 287.459,
+            "my": 259.015
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 242.802,
-            "my": 240.071
+            "mx": 160.427,
+            "my": 283.534
           }
         ],
-        "farmPatches": [
-          {
-            "id": "patch_eastbrook",
-            "mx": 288.996,
-            "my": 257.138
-          }
-        ]
+        "farmPatches": []
       }
     },
     {
       "in": {
         "snapshot": "station",
         "zone": "eastbrook_vale",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 2,
         "panned": true,
-        "cx": 33,
-        "cz": -106,
+        "cx": 84.3,
+        "cz": -117.5,
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
         "region": {
-          "minX": -79.5,
-          "maxX": 145.5,
-          "minZ": -218.5,
-          "maxZ": 6.5
+          "minX": -45,
+          "maxX": 180,
+          "minZ": -225,
+          "maxZ": 0
         },
         "labels": true,
         "player": {
-          "mx": 347.022,
-          "my": 199.111
+          "mx": 308.793,
+          "my": 210.489
         },
         "ping": null,
         "party": [
           {
             "pid": 20,
-            "wx": -2,
-            "wz": -89,
-            "mx": 335.644,
-            "my": 217.316
+            "wx": 49.3,
+            "wz": -100.5,
+            "mx": 297.415,
+            "my": 228.693
           }
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 339.035,
-            "my": 257.638
+            "mx": 439.819,
+            "my": 340.787
           }
         ],
         "questAreas": [
           {
-            "mx": 383.431,
-            "my": -23.893,
-            "radius": 73.956,
+            "mx": 374.329,
+            "my": 218.908,
+            "radius": 13.653,
             "numbers": [
               1
             ]
           },
           {
-            "mx": 326.793,
-            "my": 188.803,
+            "mx": 439.819,
+            "my": 340.787,
+            "radius": 13.653,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 515.322,
+            "my": 261.985,
+            "radius": 13.653,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 420.068,
+            "my": 265.785,
             "radius": 13.653,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 339.035,
-            "my": 257.638,
-            "radius": 13.653,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 340.787,
-            "my": 235.11,
+            "mx": 332.208,
+            "my": 219.273,
             "radius": 13.653,
             "numbers": [
               2
@@ -1785,62 +1796,51 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 355.97,
-            "my": 240.225
+            "mx": 473.316,
+            "my": 251.221
           },
           {
             "kind": "noticeboard",
-            "mx": 351.573,
-            "my": 261.006
+            "mx": 423.253,
+            "my": 251.221
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 333.369,
-            "my": 208.213
-          },
-          {
-            "id": "station_eastbrook_kitchens",
-            "mx": 405.891,
-            "my": 219.136
+            "mx": 295.14,
+            "my": 219.591
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 319.154,
-            "my": 187.855
+            "mx": 349.753,
+            "my": 235.748
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 327.839,
-            "my": 202.752
+            "mx": 374.508,
+            "my": 234.61
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 325.177,
-            "my": 186.596
+            "mx": 340.252,
+            "my": 213.504
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 333.824,
-            "my": 183.182
+            "mx": 213.22,
+            "my": 238.023
           }
         ],
-        "farmPatches": [
-          {
-            "id": "patch_eastbrook",
-            "mx": 380.018,
-            "my": 200.249
-          }
-        ]
+        "farmPatches": []
       }
     },
     {
       "in": {
         "snapshot": "station",
         "zone": "eastbrook_vale",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 4,
         "panned": false,
         "cx": 0,
@@ -1848,15 +1848,15 @@
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
         "region": {
-          "minX": -63.25,
-          "maxX": 49.25,
-          "minZ": -137.25,
-          "maxZ": -24.75
+          "minX": -11.950000000000003,
+          "maxX": 100.55,
+          "minZ": -148.75,
+          "maxZ": -36.25
         },
         "labels": true,
         "player": {
@@ -1867,46 +1867,54 @@
         "party": [
           {
             "pid": 20,
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 233.244,
             "my": 292.409
           }
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 240.026,
-            "my": 373.055
+            "mx": 518.053,
+            "my": 516.597
           }
         ],
         "questAreas": [
           {
-            "mx": 215.541,
-            "my": 235.383,
+            "mx": 387.072,
+            "my": 272.839,
+            "radius": 27.307,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 518.053,
+            "my": 516.597,
+            "radius": 27.307,
+            "numbers": [
+              1
+            ]
+          },
+          {
+            "mx": 478.549,
+            "my": 366.592,
             "radius": 27.307,
             "numbers": [
               2
             ]
           },
           {
-            "mx": 240.026,
-            "my": 373.055,
-            "radius": 27.307,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 243.53,
-            "my": 327.999,
+            "mx": 302.831,
+            "my": 273.567,
             "radius": 27.307,
             "numbers": [
               2
@@ -1916,14 +1924,9 @@
         "navigation": [],
         "services": [
           {
-            "kind": "mailbox",
-            "mx": 269.653,
-            "my": 342.471
-          },
-          {
             "kind": "noticeboard",
-            "mx": 265.102,
-            "my": 379.79
+            "mx": 484.921,
+            "my": 337.465
           }
         ],
         "stations": [
@@ -1933,62 +1936,51 @@
             "my": 274.204
           },
           {
-            "id": "station_eastbrook_kitchens",
-            "mx": 373.737,
-            "my": 296.05
-          },
-          {
             "id": "station_eastbrook_loom",
-            "mx": 212.992,
-            "my": 246.215
+            "mx": 337.92,
+            "my": 306.517
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 217.634,
-            "my": 263.282
+            "mx": 383.431,
+            "my": 304.242
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 212.309,
-            "my": 221.969
+            "mx": 328.818,
+            "my": 271.929
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 236.604,
-            "my": 224.142
+            "mx": 64.853,
+            "my": 311.068
           }
         ],
-        "farmPatches": [
-          {
-            "id": "patch_eastbrook",
-            "mx": 321.991,
-            "my": 258.276
-          }
-        ]
+        "farmPatches": []
       }
     },
     {
       "in": {
         "snapshot": "station",
         "zone": "eastbrook_vale",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 4,
         "panned": true,
-        "cx": 33,
-        "cz": -106,
+        "cx": 84.3,
+        "cz": -117.5,
         "pinged": false,
         "pingX": 0,
         "pingZ": 0,
-        "quests": "c1_00_meadow_wolves,c1_08_vouch",
+        "quests": "c1_08_vouch,c1_09_buckles_glory",
         "canvas": 512
       },
       "out": {
         "region": {
-          "minX": -23.25,
-          "maxX": 89.25,
-          "minZ": -162.25,
-          "maxZ": -49.75
+          "minX": 28.049999999999997,
+          "maxX": 140.55,
+          "minZ": -173.75,
+          "maxZ": -61.25
         },
         "labels": true,
         "player": {
@@ -1999,46 +1991,32 @@
         "party": [
           {
             "pid": 20,
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 415.289,
             "my": 178.631
           }
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
-        "npcs": [
-          {
-            "kind": "available",
-            "mx": 422.07,
-            "my": 259.277
-          }
-        ],
+        "npcs": [],
         "questAreas": [
           {
-            "mx": 397.585,
-            "my": 121.606,
+            "mx": 569.116,
+            "my": 159.061,
             "radius": 27.307,
             "numbers": [
-              2
+              1
             ]
           },
           {
-            "mx": 422.07,
-            "my": 259.277,
-            "radius": 27.307,
-            "numbers": [
-              2
-            ]
-          },
-          {
-            "mx": 425.574,
-            "my": 214.221,
+            "mx": 484.875,
+            "my": 159.79,
             "radius": 27.307,
             "numbers": [
               2
@@ -2046,18 +2024,7 @@
           }
         ],
         "navigation": [],
-        "services": [
-          {
-            "kind": "mailbox",
-            "mx": 451.698,
-            "my": 228.693
-          },
-          {
-            "kind": "noticeboard",
-            "mx": 447.147,
-            "my": 266.012
-          }
-        ],
+        "services": [],
         "stations": [
           {
             "id": "station_eastbrook_forge",
@@ -2065,33 +2032,17 @@
             "my": 160.427
           },
           {
-            "id": "station_eastbrook_loom",
-            "mx": 395.036,
-            "my": 132.437
-          },
-          {
-            "id": "station_eastbrook_toolworks",
-            "mx": 399.679,
-            "my": 149.504
-          },
-          {
             "id": "station_eastbrook_apothecary",
-            "mx": 394.354,
-            "my": 108.191
+            "mx": 499.862,
+            "my": 158.151
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 418.648,
-            "my": 110.364
+            "mx": 246.898,
+            "my": 197.291
           }
         ],
-        "farmPatches": [
-          {
-            "id": "patch_eastbrook",
-            "mx": 499.036,
-            "my": 144.498
-          }
-        ]
+        "farmPatches": []
       }
     },
     {
@@ -2134,16 +2085,16 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 208.771,
-            "my": 377.424
+            "mx": 219.91,
+            "my": 426.394
           }
         ],
         "questAreas": [
@@ -2164,17 +2115,9 @@
             ]
           },
           {
-            "mx": 339.058,
-            "my": 424.391,
-            "radius": 27.307,
-            "numbers": [
-              1
-            ]
-          },
-          {
-            "mx": 234.361,
-            "my": 83.046,
-            "radius": 25.712,
+            "mx": 236.897,
+            "my": 79.976,
+            "radius": 20.682,
             "numbers": [
               2
             ]
@@ -2188,8 +2131,8 @@
             ]
           },
           {
-            "mx": 205.938,
-            "my": 351.346,
+            "mx": 166.104,
+            "my": 365.636,
             "radius": 6.827,
             "numbers": [
               2
@@ -2206,52 +2149,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 216.178,
-            "my": 369.778
+            "mx": 236.658,
+            "my": 381.611
           },
           {
             "kind": "noticeboard",
-            "mx": 215.04,
-            "my": 379.108
+            "mx": 211.627,
+            "my": 381.611
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 202.402,
-            "my": 349.176
+            "mx": 147.57,
+            "my": 365.796
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 242.199,
-            "my": 358.172
+            "mx": 266.24,
+            "my": 366.592
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 202.012,
-            "my": 345.714
+            "mx": 174.876,
+            "my": 373.874
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 203.173,
-            "my": 349.98
+            "mx": 186.254,
+            "my": 373.305
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 201.842,
-            "my": 341.902
+            "mx": 172.601,
+            "my": 365.227
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 206.165,
-            "my": 340.196
+            "mx": 106.61,
+            "my": 375.012
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 229.262,
-            "my": 348.729
+            "mx": 279.893,
+            "my": 499.898
           }
         ]
       }
@@ -2296,16 +2239,16 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [
           {
             "kind": "available",
-            "mx": 208.771,
-            "my": 377.424
+            "mx": 219.91,
+            "my": 426.394
           }
         ],
         "questAreas": [
@@ -2326,17 +2269,9 @@
             ]
           },
           {
-            "mx": 339.058,
-            "my": 424.391,
-            "radius": 27.307,
-            "numbers": [
-              1
-            ]
-          },
-          {
-            "mx": 234.361,
-            "my": 83.046,
-            "radius": 25.712,
+            "mx": 236.897,
+            "my": 79.976,
+            "radius": 20.682,
             "numbers": [
               2
             ]
@@ -2350,8 +2285,8 @@
             ]
           },
           {
-            "mx": 205.938,
-            "my": 351.346,
+            "mx": 166.104,
+            "my": 365.636,
             "radius": 6.827,
             "numbers": [
               2
@@ -2368,52 +2303,52 @@
         "services": [
           {
             "kind": "mailbox",
-            "mx": 216.178,
-            "my": 369.778
+            "mx": 236.658,
+            "my": 381.611
           },
           {
             "kind": "noticeboard",
-            "mx": 215.04,
-            "my": 379.108
+            "mx": 211.627,
+            "my": 381.611
           }
         ],
         "stations": [
           {
             "id": "station_eastbrook_forge",
-            "mx": 202.402,
-            "my": 349.176
+            "mx": 147.57,
+            "my": 365.796
           },
           {
             "id": "station_eastbrook_kitchens",
-            "mx": 242.199,
-            "my": 358.172
+            "mx": 266.24,
+            "my": 366.592
           },
           {
             "id": "station_eastbrook_loom",
-            "mx": 202.012,
-            "my": 345.714
+            "mx": 174.876,
+            "my": 373.874
           },
           {
             "id": "station_eastbrook_toolworks",
-            "mx": 203.173,
-            "my": 349.98
+            "mx": 186.254,
+            "my": 373.305
           },
           {
             "id": "station_eastbrook_apothecary",
-            "mx": 201.842,
-            "my": 341.902
+            "mx": 172.601,
+            "my": 365.227
           },
           {
             "id": "station_eastbrook_tannery",
-            "mx": 206.165,
-            "my": 340.196
+            "mx": 106.61,
+            "my": 375.012
           }
         ],
         "farmPatches": [
           {
             "id": "patch_eastbrook",
-            "mx": 229.262,
-            "my": 348.729
+            "mx": 279.893,
+            "my": 499.898
           }
         ]
       }
@@ -2458,8 +2393,8 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
@@ -2482,9 +2417,9 @@
             ]
           },
           {
-            "mx": 283.515,
-            "my": 166.093,
-            "radius": 51.424,
+            "mx": 288.586,
+            "my": 159.953,
+            "radius": 41.364,
             "numbers": [
               2
             ]
@@ -2539,8 +2474,8 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
@@ -2563,9 +2498,9 @@
             ]
           },
           {
-            "mx": 283.515,
-            "my": 166.093,
-            "radius": 51.424,
+            "mx": 288.586,
+            "my": 159.953,
+            "radius": 41.364,
             "numbers": [
               2
             ]
@@ -2617,8 +2552,8 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
@@ -2641,9 +2576,9 @@
             ]
           },
           {
-            "mx": 374.537,
-            "my": 166.093,
-            "radius": 51.424,
+            "mx": 379.608,
+            "my": 159.953,
+            "radius": 41.364,
             "numbers": [
               2
             ]
@@ -2695,17 +2630,17 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
         "npcs": [],
         "questAreas": [
           {
-            "mx": 311.031,
-            "my": 269.881,
-            "radius": 102.847,
+            "mx": 321.172,
+            "my": 257.6,
+            "radius": 82.727,
             "numbers": [
               2
             ]
@@ -2757,8 +2692,8 @@
         ],
         "givers": [
           {
-            "x": -3.49,
-            "z": -106.72,
+            "x": -13.28,
+            "z": -149.76,
             "kind": "available"
           }
         ],
@@ -2773,9 +2708,9 @@
             ]
           },
           {
-            "mx": 493.075,
-            "my": 156.103,
-            "radius": 102.847,
+            "mx": 503.216,
+            "my": 143.823,
+            "radius": 82.727,
             "numbers": [
               2
             ]

@@ -112,27 +112,19 @@
         "markers": [
           {
             "kind": "station",
-            "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
-            "mx": 70.8,
-            "my": 21.5
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_kitchens",
-            "wx": -32.87,
-            "wz": -89.8,
-            "mx": 124.979,
-            "my": 29.66
+            "ref": "station:station_eastbrook_loom",
+            "wx": 26.3,
+            "wz": -103.6,
+            "mx": 24.39,
+            "my": 53.12
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 66.669,
-            "my": 17.42
+            "wx": 16.3,
+            "wz": -103.1,
+            "mx": 41.39,
+            "my": 52.27
           },
           {
             "kind": "town-project",
@@ -344,11 +336,19 @@
         "markers": [
           {
             "kind": "station",
-            "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
-            "mx": 70.8,
-            "my": 21.5
+            "ref": "station:station_eastbrook_loom",
+            "wx": 26.3,
+            "wz": -103.6,
+            "mx": 24.39,
+            "my": 53.12
+          },
+          {
+            "kind": "station",
+            "ref": "station:station_eastbrook_toolworks",
+            "wx": 16.3,
+            "wz": -103.1,
+            "mx": 41.39,
+            "my": 52.27
           },
           {
             "kind": "town-project",
@@ -1636,8 +1636,8 @@
     {
       "in": {
         "snapshot": "station",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 1,
         "profile": "standard",
         "canvas": 162,
@@ -1649,63 +1649,63 @@
           {
             "id": 2,
             "kind": "npc",
-            "x": -0.75,
-            "z": -77.5,
+            "x": 50.55,
+            "z": -89,
             "quest": true
           },
           {
             "id": 3,
             "kind": "npc",
-            "x": -11,
-            "z": -72
+            "x": 40.3,
+            "z": -83.5
           },
           {
             "id": 4,
             "kind": "mob",
-            "x": -17.5,
-            "z": -76.75,
+            "x": 33.8,
+            "z": -88.25,
             "hostile": true
           },
           {
             "id": 5,
             "kind": "mob",
-            "x": 23,
-            "z": -93,
+            "x": 74.3,
+            "z": -104.5,
             "hostile": true
           },
           {
             "id": 6,
             "kind": "object",
-            "x": -5,
-            "z": -88.75,
+            "x": 46.3,
+            "z": -100.25,
             "lootable": true
           },
           {
             "id": 7,
             "kind": "mob",
-            "x": 393,
-            "z": -81,
+            "x": 444.3,
+            "z": -92.5,
             "hostile": true
           },
           {
             "id": 8,
             "kind": "player",
-            "x": -14,
-            "z": -86,
+            "x": 37.3,
+            "z": -97.5,
             "ally": "friend"
           },
           {
             "id": 9,
             "kind": "player",
-            "x": 4,
-            "z": -68,
+            "x": 55.3,
+            "z": -79.5,
             "ally": "guild"
           },
           {
             "id": 10,
             "kind": "player",
-            "x": -4,
-            "z": -78
+            "x": 47.3,
+            "z": -89.5
           }
         ],
         "party": [
@@ -1713,129 +1713,97 @@
             "pid": 1,
             "cls": "warrior",
             "dead": 0,
-            "x": -7,
-            "z": -81
+            "x": 44.3,
+            "z": -92.5
           },
           {
             "pid": 20,
             "cls": "mage",
             "dead": 0,
-            "x": -2,
-            "z": -89
+            "x": 49.3,
+            "z": -100.5
           },
           {
             "pid": 21,
             "cls": "priest",
             "dead": 1,
-            "x": 23,
-            "z": 59
+            "x": 74.3,
+            "z": 47.5
           },
           {
             "pid": 22,
             "cls": "rogue",
             "dead": 0,
-            "x": -267,
-            "z": -171
+            "x": -215.7,
+            "z": -182.5
           }
         ],
         "corpse": {
-          "x": -19,
-          "z": -75
+          "x": 32.3,
+          "z": -86.5
         },
         "markers": [
           {
             "kind": "station",
             "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
+            "wx": 50.3,
+            "wz": -96.5,
             "mx": 70.8,
             "my": 87.8
           },
           {
             "kind": "station",
-            "ref": "station:station_eastbrook_kitchens",
-            "wx": -32.87,
-            "wz": -89.8,
-            "mx": 124.979,
-            "my": 95.96
-          },
-          {
-            "kind": "station",
             "ref": "station:station_eastbrook_loom",
-            "wx": 2.45,
-            "wz": -78.85,
-            "mx": 64.935,
-            "my": 77.345
+            "wx": 26.3,
+            "wz": -103.6,
+            "mx": 111.6,
+            "my": 99.87
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 66.669,
-            "my": 83.72
+            "wx": 16.3,
+            "wz": -103.1,
+            "mx": 128.6,
+            "my": 99.02
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_apothecary",
-            "wx": 2.6,
-            "wz": -75.5,
-            "mx": 64.68,
-            "my": 71.65
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_tannery",
-            "wx": -1.2,
-            "wz": -74,
-            "mx": 71.14,
-            "my": 69.1
-          },
-          {
-            "kind": "farm-patch",
-            "ref": "farm:patch_eastbrook",
-            "wx": -21.5,
-            "wz": -81.5,
-            "mx": 105.65,
-            "my": 81.85
-          },
-          {
-            "kind": "town-project",
-            "ref": "project:eastbrook_yard_well",
-            "wx": -10,
-            "wz": -118,
-            "mx": 86.1,
-            "my": 143.9
+            "wx": 28.3,
+            "wz": -96,
+            "mx": 108.2,
+            "my": 86.95
           },
           {
             "kind": "mob",
             "ref": "entity:4",
-            "wx": -17.5,
-            "wz": -76.75,
+            "wx": 33.8,
+            "wz": -88.25,
             "mx": 98.85,
             "my": 73.775
           },
           {
             "kind": "mob",
             "ref": "entity:5",
-            "wx": 23,
-            "wz": -93,
+            "wx": 74.3,
+            "wz": -104.5,
             "mx": 30,
             "my": 101.4
           },
           {
             "kind": "object-loot",
             "ref": "entity:6",
-            "wx": -5,
-            "wz": -88.75,
+            "wx": 46.3,
+            "wz": -100.25,
             "mx": 77.6,
             "my": 94.175
           },
           {
             "kind": "ally",
             "ref": "entity:8",
-            "wx": -14,
-            "wz": -86,
+            "wx": 37.3,
+            "wz": -97.5,
             "mx": 92.9,
             "my": 89.5,
             "ally": "friend"
@@ -1843,8 +1811,8 @@
           {
             "kind": "ally",
             "ref": "entity:9",
-            "wx": 4,
-            "wz": -68,
+            "wx": 55.3,
+            "wz": -79.5,
             "mx": 62.3,
             "my": 58.9,
             "ally": "guild"
@@ -1852,56 +1820,56 @@
           {
             "kind": "corpse",
             "ref": "corpse",
-            "wx": -19,
-            "wz": -75,
+            "wx": 32.3,
+            "wz": -86.5,
             "mx": 101.4,
             "my": 70.8
           },
           {
             "kind": "party-disc",
             "ref": "party:20",
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 72.5,
             "my": 94.6
           },
           {
             "kind": "party-arrow",
             "ref": "party:21",
-            "wx": 23,
-            "wz": 59,
+            "wx": 74.3,
+            "wz": 47.5,
             "mx": 66.087,
             "my": 11.407
           },
           {
             "kind": "party-arrow",
             "ref": "party:22",
-            "wx": -267,
-            "wz": -171,
+            "wx": -215.7,
+            "wz": -182.5,
             "mx": 148.257,
             "my": 104.281
           },
           {
             "kind": "npc",
             "ref": "entity:2",
-            "wx": -0.75,
-            "wz": -77.5,
+            "wx": 50.55,
+            "wz": -89,
             "mx": 70.375,
             "my": 75.05
           },
           {
             "kind": "npc",
             "ref": "entity:3",
-            "wx": -11,
-            "wz": -72,
+            "wx": 40.3,
+            "wz": -83.5,
             "mx": 87.8,
             "my": 65.7
           },
           {
             "kind": "player",
             "ref": "player",
-            "wx": -7,
-            "wz": -81,
+            "wx": 44.3,
+            "wz": -92.5,
             "mx": 81,
             "my": 81
           }
@@ -1911,8 +1879,8 @@
     {
       "in": {
         "snapshot": "station",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 1,
         "profile": "compact",
         "canvas": 162,
@@ -1924,63 +1892,63 @@
           {
             "id": 2,
             "kind": "npc",
-            "x": -0.75,
-            "z": -77.5,
+            "x": 50.55,
+            "z": -89,
             "quest": true
           },
           {
             "id": 3,
             "kind": "npc",
-            "x": -11,
-            "z": -72
+            "x": 40.3,
+            "z": -83.5
           },
           {
             "id": 4,
             "kind": "mob",
-            "x": -17.5,
-            "z": -76.75,
+            "x": 33.8,
+            "z": -88.25,
             "hostile": true
           },
           {
             "id": 5,
             "kind": "mob",
-            "x": 23,
-            "z": -93,
+            "x": 74.3,
+            "z": -104.5,
             "hostile": true
           },
           {
             "id": 6,
             "kind": "object",
-            "x": -5,
-            "z": -88.75,
+            "x": 46.3,
+            "z": -100.25,
             "lootable": true
           },
           {
             "id": 7,
             "kind": "mob",
-            "x": 393,
-            "z": -81,
+            "x": 444.3,
+            "z": -92.5,
             "hostile": true
           },
           {
             "id": 8,
             "kind": "player",
-            "x": -14,
-            "z": -86,
+            "x": 37.3,
+            "z": -97.5,
             "ally": "friend"
           },
           {
             "id": 9,
             "kind": "player",
-            "x": 4,
-            "z": -68,
+            "x": 55.3,
+            "z": -79.5,
             "ally": "guild"
           },
           {
             "id": 10,
             "kind": "player",
-            "x": -4,
-            "z": -78
+            "x": 47.3,
+            "z": -89.5
           }
         ],
         "party": [
@@ -1988,129 +1956,97 @@
             "pid": 1,
             "cls": "warrior",
             "dead": 0,
-            "x": -7,
-            "z": -81
+            "x": 44.3,
+            "z": -92.5
           },
           {
             "pid": 20,
             "cls": "mage",
             "dead": 0,
-            "x": -2,
-            "z": -89
+            "x": 49.3,
+            "z": -100.5
           },
           {
             "pid": 21,
             "cls": "priest",
             "dead": 1,
-            "x": 23,
-            "z": 59
+            "x": 74.3,
+            "z": 47.5
           },
           {
             "pid": 22,
             "cls": "rogue",
             "dead": 0,
-            "x": -267,
-            "z": -171
+            "x": -215.7,
+            "z": -182.5
           }
         ],
         "corpse": {
-          "x": -19,
-          "z": -75
+          "x": 32.3,
+          "z": -86.5
         },
         "markers": [
           {
             "kind": "station",
             "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
+            "wx": 50.3,
+            "wz": -96.5,
             "mx": 70.8,
             "my": 87.8
           },
           {
             "kind": "station",
-            "ref": "station:station_eastbrook_kitchens",
-            "wx": -32.87,
-            "wz": -89.8,
-            "mx": 124.979,
-            "my": 95.96
-          },
-          {
-            "kind": "station",
             "ref": "station:station_eastbrook_loom",
-            "wx": 2.45,
-            "wz": -78.85,
-            "mx": 64.935,
-            "my": 77.345
+            "wx": 26.3,
+            "wz": -103.6,
+            "mx": 111.6,
+            "my": 99.87
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 66.669,
-            "my": 83.72
+            "wx": 16.3,
+            "wz": -103.1,
+            "mx": 128.6,
+            "my": 99.02
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_apothecary",
-            "wx": 2.6,
-            "wz": -75.5,
-            "mx": 64.68,
-            "my": 71.65
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_tannery",
-            "wx": -1.2,
-            "wz": -74,
-            "mx": 71.14,
-            "my": 69.1
-          },
-          {
-            "kind": "farm-patch",
-            "ref": "farm:patch_eastbrook",
-            "wx": -21.5,
-            "wz": -81.5,
-            "mx": 105.65,
-            "my": 81.85
-          },
-          {
-            "kind": "town-project",
-            "ref": "project:eastbrook_yard_well",
-            "wx": -10,
-            "wz": -118,
-            "mx": 86.1,
-            "my": 143.9
+            "wx": 28.3,
+            "wz": -96,
+            "mx": 108.2,
+            "my": 86.95
           },
           {
             "kind": "mob",
             "ref": "entity:4",
-            "wx": -17.5,
-            "wz": -76.75,
+            "wx": 33.8,
+            "wz": -88.25,
             "mx": 98.85,
             "my": 73.775
           },
           {
             "kind": "mob",
             "ref": "entity:5",
-            "wx": 23,
-            "wz": -93,
+            "wx": 74.3,
+            "wz": -104.5,
             "mx": 30,
             "my": 101.4
           },
           {
             "kind": "object-loot",
             "ref": "entity:6",
-            "wx": -5,
-            "wz": -88.75,
+            "wx": 46.3,
+            "wz": -100.25,
             "mx": 77.6,
             "my": 94.175
           },
           {
             "kind": "ally",
             "ref": "entity:8",
-            "wx": -14,
-            "wz": -86,
+            "wx": 37.3,
+            "wz": -97.5,
             "mx": 92.9,
             "my": 89.5,
             "ally": "friend"
@@ -2118,8 +2054,8 @@
           {
             "kind": "ally",
             "ref": "entity:9",
-            "wx": 4,
-            "wz": -68,
+            "wx": 55.3,
+            "wz": -79.5,
             "mx": 62.3,
             "my": 58.9,
             "ally": "guild"
@@ -2127,56 +2063,56 @@
           {
             "kind": "corpse",
             "ref": "corpse",
-            "wx": -19,
-            "wz": -75,
+            "wx": 32.3,
+            "wz": -86.5,
             "mx": 101.4,
             "my": 70.8
           },
           {
             "kind": "party-disc",
             "ref": "party:20",
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 72.5,
             "my": 94.6
           },
           {
             "kind": "party-arrow",
             "ref": "party:21",
-            "wx": 23,
-            "wz": 59,
+            "wx": 74.3,
+            "wz": 47.5,
             "mx": 66.844,
             "my": 14.937
           },
           {
             "kind": "party-arrow",
             "ref": "party:22",
-            "wx": -267,
-            "wz": -171,
+            "wx": -215.7,
+            "wz": -182.5,
             "mx": 144.846,
             "my": 103.101
           },
           {
             "kind": "npc",
             "ref": "entity:2",
-            "wx": -0.75,
-            "wz": -77.5,
+            "wx": 50.55,
+            "wz": -89,
             "mx": 70.375,
             "my": 75.05
           },
           {
             "kind": "npc",
             "ref": "entity:3",
-            "wx": -11,
-            "wz": -72,
+            "wx": 40.3,
+            "wz": -83.5,
             "mx": 87.8,
             "my": 65.7
           },
           {
             "kind": "player",
             "ref": "player",
-            "wx": -7,
-            "wz": -81,
+            "wx": 44.3,
+            "wz": -92.5,
             "mx": 81,
             "my": 81
           }
@@ -2186,8 +2122,8 @@
     {
       "in": {
         "snapshot": "station",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 1.5,
         "profile": "standard",
         "canvas": 162,
@@ -2199,63 +2135,63 @@
           {
             "id": 2,
             "kind": "npc",
-            "x": -0.75,
-            "z": -77.5,
+            "x": 50.55,
+            "z": -89,
             "quest": true
           },
           {
             "id": 3,
             "kind": "npc",
-            "x": -11,
-            "z": -72
+            "x": 40.3,
+            "z": -83.5
           },
           {
             "id": 4,
             "kind": "mob",
-            "x": -17.5,
-            "z": -76.75,
+            "x": 33.8,
+            "z": -88.25,
             "hostile": true
           },
           {
             "id": 5,
             "kind": "mob",
-            "x": 23,
-            "z": -93,
+            "x": 74.3,
+            "z": -104.5,
             "hostile": true
           },
           {
             "id": 6,
             "kind": "object",
-            "x": -5,
-            "z": -88.75,
+            "x": 46.3,
+            "z": -100.25,
             "lootable": true
           },
           {
             "id": 7,
             "kind": "mob",
-            "x": 393,
-            "z": -81,
+            "x": 444.3,
+            "z": -92.5,
             "hostile": true
           },
           {
             "id": 8,
             "kind": "player",
-            "x": -14,
-            "z": -86,
+            "x": 37.3,
+            "z": -97.5,
             "ally": "friend"
           },
           {
             "id": 9,
             "kind": "player",
-            "x": 4,
-            "z": -68,
+            "x": 55.3,
+            "z": -79.5,
             "ally": "guild"
           },
           {
             "id": 10,
             "kind": "player",
-            "x": -4,
-            "z": -78
+            "x": 47.3,
+            "z": -89.5
           }
         ],
         "party": [
@@ -2263,105 +2199,81 @@
             "pid": 1,
             "cls": "warrior",
             "dead": 0,
-            "x": -7,
-            "z": -81
+            "x": 44.3,
+            "z": -92.5
           },
           {
             "pid": 20,
             "cls": "mage",
             "dead": 0,
-            "x": -2,
-            "z": -89
+            "x": 49.3,
+            "z": -100.5
           },
           {
             "pid": 21,
             "cls": "priest",
             "dead": 1,
-            "x": 23,
-            "z": 59
+            "x": 74.3,
+            "z": 47.5
           },
           {
             "pid": 22,
             "cls": "rogue",
             "dead": 0,
-            "x": -267,
-            "z": -171
+            "x": -215.7,
+            "z": -182.5
           }
         ],
         "corpse": {
-          "x": -19,
-          "z": -75
+          "x": 32.3,
+          "z": -86.5
         },
         "markers": [
           {
             "kind": "station",
             "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
+            "wx": 50.3,
+            "wz": -96.5,
             "mx": 65.7,
             "my": 91.2
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_loom",
-            "wx": 2.45,
-            "wz": -78.85,
-            "mx": 56.903,
-            "my": 75.517
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 59.504,
-            "my": 85.08
+            "wx": 26.3,
+            "wz": -103.6,
+            "mx": 126.9,
+            "my": 109.305
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_apothecary",
-            "wx": 2.6,
-            "wz": -75.5,
-            "mx": 56.52,
-            "my": 66.975
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_tannery",
-            "wx": -1.2,
-            "wz": -74,
-            "mx": 66.21,
-            "my": 63.15
-          },
-          {
-            "kind": "farm-patch",
-            "ref": "farm:patch_eastbrook",
-            "wx": -21.5,
-            "wz": -81.5,
-            "mx": 117.975,
-            "my": 82.275
+            "wx": 28.3,
+            "wz": -96,
+            "mx": 121.8,
+            "my": 89.925
           },
           {
             "kind": "mob",
             "ref": "entity:4",
-            "wx": -17.5,
-            "wz": -76.75,
+            "wx": 33.8,
+            "wz": -88.25,
             "mx": 107.775,
             "my": 70.163
           },
           {
             "kind": "object-loot",
             "ref": "entity:6",
-            "wx": -5,
-            "wz": -88.75,
+            "wx": 46.3,
+            "wz": -100.25,
             "mx": 75.9,
             "my": 100.763
           },
           {
             "kind": "ally",
             "ref": "entity:8",
-            "wx": -14,
-            "wz": -86,
+            "wx": 37.3,
+            "wz": -97.5,
             "mx": 98.85,
             "my": 93.75,
             "ally": "friend"
@@ -2369,8 +2281,8 @@
           {
             "kind": "ally",
             "ref": "entity:9",
-            "wx": 4,
-            "wz": -68,
+            "wx": 55.3,
+            "wz": -79.5,
             "mx": 52.95,
             "my": 47.85,
             "ally": "guild"
@@ -2378,56 +2290,56 @@
           {
             "kind": "corpse",
             "ref": "corpse",
-            "wx": -19,
-            "wz": -75,
+            "wx": 32.3,
+            "wz": -86.5,
             "mx": 111.6,
             "my": 65.7
           },
           {
             "kind": "party-disc",
             "ref": "party:20",
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 68.25,
             "my": 101.4
           },
           {
             "kind": "party-arrow",
             "ref": "party:21",
-            "wx": 23,
-            "wz": 59,
+            "wx": 74.3,
+            "wz": 47.5,
             "mx": 66.087,
             "my": 11.407
           },
           {
             "kind": "party-arrow",
             "ref": "party:22",
-            "wx": -267,
-            "wz": -171,
+            "wx": -215.7,
+            "wz": -182.5,
             "mx": 148.257,
             "my": 104.281
           },
           {
             "kind": "npc",
             "ref": "entity:2",
-            "wx": -0.75,
-            "wz": -77.5,
+            "wx": 50.55,
+            "wz": -89,
             "mx": 65.063,
             "my": 72.075
           },
           {
             "kind": "npc",
             "ref": "entity:3",
-            "wx": -11,
-            "wz": -72,
+            "wx": 40.3,
+            "wz": -83.5,
             "mx": 91.2,
             "my": 58.05
           },
           {
             "kind": "player",
             "ref": "player",
-            "wx": -7,
-            "wz": -81,
+            "wx": 44.3,
+            "wz": -92.5,
             "mx": 81,
             "my": 81
           }
@@ -2437,8 +2349,8 @@
     {
       "in": {
         "snapshot": "station",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 1.5,
         "profile": "compact",
         "canvas": 162,
@@ -2450,63 +2362,63 @@
           {
             "id": 2,
             "kind": "npc",
-            "x": -0.75,
-            "z": -77.5,
+            "x": 50.55,
+            "z": -89,
             "quest": true
           },
           {
             "id": 3,
             "kind": "npc",
-            "x": -11,
-            "z": -72
+            "x": 40.3,
+            "z": -83.5
           },
           {
             "id": 4,
             "kind": "mob",
-            "x": -17.5,
-            "z": -76.75,
+            "x": 33.8,
+            "z": -88.25,
             "hostile": true
           },
           {
             "id": 5,
             "kind": "mob",
-            "x": 23,
-            "z": -93,
+            "x": 74.3,
+            "z": -104.5,
             "hostile": true
           },
           {
             "id": 6,
             "kind": "object",
-            "x": -5,
-            "z": -88.75,
+            "x": 46.3,
+            "z": -100.25,
             "lootable": true
           },
           {
             "id": 7,
             "kind": "mob",
-            "x": 393,
-            "z": -81,
+            "x": 444.3,
+            "z": -92.5,
             "hostile": true
           },
           {
             "id": 8,
             "kind": "player",
-            "x": -14,
-            "z": -86,
+            "x": 37.3,
+            "z": -97.5,
             "ally": "friend"
           },
           {
             "id": 9,
             "kind": "player",
-            "x": 4,
-            "z": -68,
+            "x": 55.3,
+            "z": -79.5,
             "ally": "guild"
           },
           {
             "id": 10,
             "kind": "player",
-            "x": -4,
-            "z": -78
+            "x": 47.3,
+            "z": -89.5
           }
         ],
         "party": [
@@ -2514,105 +2426,81 @@
             "pid": 1,
             "cls": "warrior",
             "dead": 0,
-            "x": -7,
-            "z": -81
+            "x": 44.3,
+            "z": -92.5
           },
           {
             "pid": 20,
             "cls": "mage",
             "dead": 0,
-            "x": -2,
-            "z": -89
+            "x": 49.3,
+            "z": -100.5
           },
           {
             "pid": 21,
             "cls": "priest",
             "dead": 1,
-            "x": 23,
-            "z": 59
+            "x": 74.3,
+            "z": 47.5
           },
           {
             "pid": 22,
             "cls": "rogue",
             "dead": 0,
-            "x": -267,
-            "z": -171
+            "x": -215.7,
+            "z": -182.5
           }
         ],
         "corpse": {
-          "x": -19,
-          "z": -75
+          "x": 32.3,
+          "z": -86.5
         },
         "markers": [
           {
             "kind": "station",
             "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
+            "wx": 50.3,
+            "wz": -96.5,
             "mx": 65.7,
             "my": 91.2
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_loom",
-            "wx": 2.45,
-            "wz": -78.85,
-            "mx": 56.903,
-            "my": 75.517
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 59.504,
-            "my": 85.08
+            "wx": 26.3,
+            "wz": -103.6,
+            "mx": 126.9,
+            "my": 109.305
           },
           {
             "kind": "station",
             "ref": "station:station_eastbrook_apothecary",
-            "wx": 2.6,
-            "wz": -75.5,
-            "mx": 56.52,
-            "my": 66.975
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_tannery",
-            "wx": -1.2,
-            "wz": -74,
-            "mx": 66.21,
-            "my": 63.15
-          },
-          {
-            "kind": "farm-patch",
-            "ref": "farm:patch_eastbrook",
-            "wx": -21.5,
-            "wz": -81.5,
-            "mx": 117.975,
-            "my": 82.275
+            "wx": 28.3,
+            "wz": -96,
+            "mx": 121.8,
+            "my": 89.925
           },
           {
             "kind": "mob",
             "ref": "entity:4",
-            "wx": -17.5,
-            "wz": -76.75,
+            "wx": 33.8,
+            "wz": -88.25,
             "mx": 107.775,
             "my": 70.163
           },
           {
             "kind": "object-loot",
             "ref": "entity:6",
-            "wx": -5,
-            "wz": -88.75,
+            "wx": 46.3,
+            "wz": -100.25,
             "mx": 75.9,
             "my": 100.763
           },
           {
             "kind": "ally",
             "ref": "entity:8",
-            "wx": -14,
-            "wz": -86,
+            "wx": 37.3,
+            "wz": -97.5,
             "mx": 98.85,
             "my": 93.75,
             "ally": "friend"
@@ -2620,8 +2508,8 @@
           {
             "kind": "ally",
             "ref": "entity:9",
-            "wx": 4,
-            "wz": -68,
+            "wx": 55.3,
+            "wz": -79.5,
             "mx": 52.95,
             "my": 47.85,
             "ally": "guild"
@@ -2629,56 +2517,56 @@
           {
             "kind": "corpse",
             "ref": "corpse",
-            "wx": -19,
-            "wz": -75,
+            "wx": 32.3,
+            "wz": -86.5,
             "mx": 111.6,
             "my": 65.7
           },
           {
             "kind": "party-disc",
             "ref": "party:20",
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 68.25,
             "my": 101.4
           },
           {
             "kind": "party-arrow",
             "ref": "party:21",
-            "wx": 23,
-            "wz": 59,
+            "wx": 74.3,
+            "wz": 47.5,
             "mx": 66.844,
             "my": 14.937
           },
           {
             "kind": "party-arrow",
             "ref": "party:22",
-            "wx": -267,
-            "wz": -171,
+            "wx": -215.7,
+            "wz": -182.5,
             "mx": 144.846,
             "my": 103.101
           },
           {
             "kind": "npc",
             "ref": "entity:2",
-            "wx": -0.75,
-            "wz": -77.5,
+            "wx": 50.55,
+            "wz": -89,
             "mx": 65.063,
             "my": 72.075
           },
           {
             "kind": "npc",
             "ref": "entity:3",
-            "wx": -11,
-            "wz": -72,
+            "wx": 40.3,
+            "wz": -83.5,
             "mx": 91.2,
             "my": 58.05
           },
           {
             "kind": "player",
             "ref": "player",
-            "wx": -7,
-            "wz": -81,
+            "wx": 44.3,
+            "wz": -92.5,
             "mx": 81,
             "my": 81
           }
@@ -2688,8 +2576,8 @@
     {
       "in": {
         "snapshot": "station",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 2,
         "profile": "standard",
         "canvas": 162,
@@ -2701,63 +2589,63 @@
           {
             "id": 2,
             "kind": "npc",
-            "x": -0.75,
-            "z": -77.5,
+            "x": 50.55,
+            "z": -89,
             "quest": true
           },
           {
             "id": 3,
             "kind": "npc",
-            "x": -11,
-            "z": -72
+            "x": 40.3,
+            "z": -83.5
           },
           {
             "id": 4,
             "kind": "mob",
-            "x": -17.5,
-            "z": -76.75,
+            "x": 33.8,
+            "z": -88.25,
             "hostile": true
           },
           {
             "id": 5,
             "kind": "mob",
-            "x": 23,
-            "z": -93,
+            "x": 74.3,
+            "z": -104.5,
             "hostile": true
           },
           {
             "id": 6,
             "kind": "object",
-            "x": -5,
-            "z": -88.75,
+            "x": 46.3,
+            "z": -100.25,
             "lootable": true
           },
           {
             "id": 7,
             "kind": "mob",
-            "x": 393,
-            "z": -81,
+            "x": 444.3,
+            "z": -92.5,
             "hostile": true
           },
           {
             "id": 8,
             "kind": "player",
-            "x": -14,
-            "z": -86,
+            "x": 37.3,
+            "z": -97.5,
             "ally": "friend"
           },
           {
             "id": 9,
             "kind": "player",
-            "x": 4,
-            "z": -68,
+            "x": 55.3,
+            "z": -79.5,
             "ally": "guild"
           },
           {
             "id": 10,
             "kind": "player",
-            "x": -4,
-            "z": -78
+            "x": 47.3,
+            "z": -89.5
           }
         ],
         "party": [
@@ -2765,105 +2653,73 @@
             "pid": 1,
             "cls": "warrior",
             "dead": 0,
-            "x": -7,
-            "z": -81
+            "x": 44.3,
+            "z": -92.5
           },
           {
             "pid": 20,
             "cls": "mage",
             "dead": 0,
-            "x": -2,
-            "z": -89
+            "x": 49.3,
+            "z": -100.5
           },
           {
             "pid": 21,
             "cls": "priest",
             "dead": 1,
-            "x": 23,
-            "z": 59
+            "x": 74.3,
+            "z": 47.5
           },
           {
             "pid": 22,
             "cls": "rogue",
             "dead": 0,
-            "x": -267,
-            "z": -171
+            "x": -215.7,
+            "z": -182.5
           }
         ],
         "corpse": {
-          "x": -19,
-          "z": -75
+          "x": 32.3,
+          "z": -86.5
         },
         "markers": [
           {
             "kind": "station",
             "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
+            "wx": 50.3,
+            "wz": -96.5,
             "mx": 60.6,
             "my": 94.6
           },
           {
             "kind": "station",
-            "ref": "station:station_eastbrook_loom",
-            "wx": 2.45,
-            "wz": -78.85,
-            "mx": 48.87,
-            "my": 73.69
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 52.338,
-            "my": 86.44
-          },
-          {
-            "kind": "station",
             "ref": "station:station_eastbrook_apothecary",
-            "wx": 2.6,
-            "wz": -75.5,
-            "mx": 48.36,
-            "my": 62.3
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_tannery",
-            "wx": -1.2,
-            "wz": -74,
-            "mx": 61.28,
-            "my": 57.2
-          },
-          {
-            "kind": "farm-patch",
-            "ref": "farm:patch_eastbrook",
-            "wx": -21.5,
-            "wz": -81.5,
-            "mx": 130.3,
-            "my": 82.7
+            "wx": 28.3,
+            "wz": -96,
+            "mx": 135.4,
+            "my": 92.9
           },
           {
             "kind": "mob",
             "ref": "entity:4",
-            "wx": -17.5,
-            "wz": -76.75,
+            "wx": 33.8,
+            "wz": -88.25,
             "mx": 116.7,
             "my": 66.55
           },
           {
             "kind": "object-loot",
             "ref": "entity:6",
-            "wx": -5,
-            "wz": -88.75,
+            "wx": 46.3,
+            "wz": -100.25,
             "mx": 74.2,
             "my": 107.35
           },
           {
             "kind": "ally",
             "ref": "entity:8",
-            "wx": -14,
-            "wz": -86,
+            "wx": 37.3,
+            "wz": -97.5,
             "mx": 104.8,
             "my": 98,
             "ally": "friend"
@@ -2871,8 +2727,8 @@
           {
             "kind": "ally",
             "ref": "entity:9",
-            "wx": 4,
-            "wz": -68,
+            "wx": 55.3,
+            "wz": -79.5,
             "mx": 43.6,
             "my": 36.8,
             "ally": "guild"
@@ -2880,56 +2736,56 @@
           {
             "kind": "corpse",
             "ref": "corpse",
-            "wx": -19,
-            "wz": -75,
+            "wx": 32.3,
+            "wz": -86.5,
             "mx": 121.8,
             "my": 60.6
           },
           {
             "kind": "party-disc",
             "ref": "party:20",
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 64,
             "my": 108.2
           },
           {
             "kind": "party-arrow",
             "ref": "party:21",
-            "wx": 23,
-            "wz": 59,
+            "wx": 74.3,
+            "wz": 47.5,
             "mx": 66.087,
             "my": 11.407
           },
           {
             "kind": "party-arrow",
             "ref": "party:22",
-            "wx": -267,
-            "wz": -171,
+            "wx": -215.7,
+            "wz": -182.5,
             "mx": 148.257,
             "my": 104.281
           },
           {
             "kind": "npc",
             "ref": "entity:2",
-            "wx": -0.75,
-            "wz": -77.5,
+            "wx": 50.55,
+            "wz": -89,
             "mx": 59.75,
             "my": 69.1
           },
           {
             "kind": "npc",
             "ref": "entity:3",
-            "wx": -11,
-            "wz": -72,
+            "wx": 40.3,
+            "wz": -83.5,
             "mx": 94.6,
             "my": 50.4
           },
           {
             "kind": "player",
             "ref": "player",
-            "wx": -7,
-            "wz": -81,
+            "wx": 44.3,
+            "wz": -92.5,
             "mx": 81,
             "my": 81
           }
@@ -2939,8 +2795,8 @@
     {
       "in": {
         "snapshot": "station",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 2,
         "profile": "compact",
         "canvas": 162,
@@ -2952,63 +2808,63 @@
           {
             "id": 2,
             "kind": "npc",
-            "x": -0.75,
-            "z": -77.5,
+            "x": 50.55,
+            "z": -89,
             "quest": true
           },
           {
             "id": 3,
             "kind": "npc",
-            "x": -11,
-            "z": -72
+            "x": 40.3,
+            "z": -83.5
           },
           {
             "id": 4,
             "kind": "mob",
-            "x": -17.5,
-            "z": -76.75,
+            "x": 33.8,
+            "z": -88.25,
             "hostile": true
           },
           {
             "id": 5,
             "kind": "mob",
-            "x": 23,
-            "z": -93,
+            "x": 74.3,
+            "z": -104.5,
             "hostile": true
           },
           {
             "id": 6,
             "kind": "object",
-            "x": -5,
-            "z": -88.75,
+            "x": 46.3,
+            "z": -100.25,
             "lootable": true
           },
           {
             "id": 7,
             "kind": "mob",
-            "x": 393,
-            "z": -81,
+            "x": 444.3,
+            "z": -92.5,
             "hostile": true
           },
           {
             "id": 8,
             "kind": "player",
-            "x": -14,
-            "z": -86,
+            "x": 37.3,
+            "z": -97.5,
             "ally": "friend"
           },
           {
             "id": 9,
             "kind": "player",
-            "x": 4,
-            "z": -68,
+            "x": 55.3,
+            "z": -79.5,
             "ally": "guild"
           },
           {
             "id": 10,
             "kind": "player",
-            "x": -4,
-            "z": -78
+            "x": 47.3,
+            "z": -89.5
           }
         ],
         "party": [
@@ -3016,105 +2872,73 @@
             "pid": 1,
             "cls": "warrior",
             "dead": 0,
-            "x": -7,
-            "z": -81
+            "x": 44.3,
+            "z": -92.5
           },
           {
             "pid": 20,
             "cls": "mage",
             "dead": 0,
-            "x": -2,
-            "z": -89
+            "x": 49.3,
+            "z": -100.5
           },
           {
             "pid": 21,
             "cls": "priest",
             "dead": 1,
-            "x": 23,
-            "z": 59
+            "x": 74.3,
+            "z": 47.5
           },
           {
             "pid": 22,
             "cls": "rogue",
             "dead": 0,
-            "x": -267,
-            "z": -171
+            "x": -215.7,
+            "z": -182.5
           }
         ],
         "corpse": {
-          "x": -19,
-          "z": -75
+          "x": 32.3,
+          "z": -86.5
         },
         "markers": [
           {
             "kind": "station",
             "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
+            "wx": 50.3,
+            "wz": -96.5,
             "mx": 60.6,
             "my": 94.6
           },
           {
             "kind": "station",
-            "ref": "station:station_eastbrook_loom",
-            "wx": 2.45,
-            "wz": -78.85,
-            "mx": 48.87,
-            "my": 73.69
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 52.338,
-            "my": 86.44
-          },
-          {
-            "kind": "station",
             "ref": "station:station_eastbrook_apothecary",
-            "wx": 2.6,
-            "wz": -75.5,
-            "mx": 48.36,
-            "my": 62.3
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_tannery",
-            "wx": -1.2,
-            "wz": -74,
-            "mx": 61.28,
-            "my": 57.2
-          },
-          {
-            "kind": "farm-patch",
-            "ref": "farm:patch_eastbrook",
-            "wx": -21.5,
-            "wz": -81.5,
-            "mx": 130.3,
-            "my": 82.7
+            "wx": 28.3,
+            "wz": -96,
+            "mx": 135.4,
+            "my": 92.9
           },
           {
             "kind": "mob",
             "ref": "entity:4",
-            "wx": -17.5,
-            "wz": -76.75,
+            "wx": 33.8,
+            "wz": -88.25,
             "mx": 116.7,
             "my": 66.55
           },
           {
             "kind": "object-loot",
             "ref": "entity:6",
-            "wx": -5,
-            "wz": -88.75,
+            "wx": 46.3,
+            "wz": -100.25,
             "mx": 74.2,
             "my": 107.35
           },
           {
             "kind": "ally",
             "ref": "entity:8",
-            "wx": -14,
-            "wz": -86,
+            "wx": 37.3,
+            "wz": -97.5,
             "mx": 104.8,
             "my": 98,
             "ally": "friend"
@@ -3122,8 +2946,8 @@
           {
             "kind": "ally",
             "ref": "entity:9",
-            "wx": 4,
-            "wz": -68,
+            "wx": 55.3,
+            "wz": -79.5,
             "mx": 43.6,
             "my": 36.8,
             "ally": "guild"
@@ -3131,56 +2955,56 @@
           {
             "kind": "corpse",
             "ref": "corpse",
-            "wx": -19,
-            "wz": -75,
+            "wx": 32.3,
+            "wz": -86.5,
             "mx": 121.8,
             "my": 60.6
           },
           {
             "kind": "party-disc",
             "ref": "party:20",
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 64,
             "my": 108.2
           },
           {
             "kind": "party-arrow",
             "ref": "party:21",
-            "wx": 23,
-            "wz": 59,
+            "wx": 74.3,
+            "wz": 47.5,
             "mx": 66.844,
             "my": 14.937
           },
           {
             "kind": "party-arrow",
             "ref": "party:22",
-            "wx": -267,
-            "wz": -171,
+            "wx": -215.7,
+            "wz": -182.5,
             "mx": 144.846,
             "my": 103.101
           },
           {
             "kind": "npc",
             "ref": "entity:2",
-            "wx": -0.75,
-            "wz": -77.5,
+            "wx": 50.55,
+            "wz": -89,
             "mx": 59.75,
             "my": 69.1
           },
           {
             "kind": "npc",
             "ref": "entity:3",
-            "wx": -11,
-            "wz": -72,
+            "wx": 40.3,
+            "wz": -83.5,
             "mx": 94.6,
             "my": 50.4
           },
           {
             "kind": "player",
             "ref": "player",
-            "wx": -7,
-            "wz": -81,
+            "wx": 44.3,
+            "wz": -92.5,
             "mx": 81,
             "my": 81
           }
@@ -3190,8 +3014,8 @@
     {
       "in": {
         "snapshot": "station",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 3,
         "profile": "standard",
         "canvas": 162,
@@ -3203,63 +3027,63 @@
           {
             "id": 2,
             "kind": "npc",
-            "x": -0.75,
-            "z": -77.5,
+            "x": 50.55,
+            "z": -89,
             "quest": true
           },
           {
             "id": 3,
             "kind": "npc",
-            "x": -11,
-            "z": -72
+            "x": 40.3,
+            "z": -83.5
           },
           {
             "id": 4,
             "kind": "mob",
-            "x": -17.5,
-            "z": -76.75,
+            "x": 33.8,
+            "z": -88.25,
             "hostile": true
           },
           {
             "id": 5,
             "kind": "mob",
-            "x": 23,
-            "z": -93,
+            "x": 74.3,
+            "z": -104.5,
             "hostile": true
           },
           {
             "id": 6,
             "kind": "object",
-            "x": -5,
-            "z": -88.75,
+            "x": 46.3,
+            "z": -100.25,
             "lootable": true
           },
           {
             "id": 7,
             "kind": "mob",
-            "x": 393,
-            "z": -81,
+            "x": 444.3,
+            "z": -92.5,
             "hostile": true
           },
           {
             "id": 8,
             "kind": "player",
-            "x": -14,
-            "z": -86,
+            "x": 37.3,
+            "z": -97.5,
             "ally": "friend"
           },
           {
             "id": 9,
             "kind": "player",
-            "x": 4,
-            "z": -68,
+            "x": 55.3,
+            "z": -79.5,
             "ally": "guild"
           },
           {
             "id": 10,
             "kind": "player",
-            "x": -4,
-            "z": -78
+            "x": 47.3,
+            "z": -89.5
           }
         ],
         "party": [
@@ -3267,97 +3091,65 @@
             "pid": 1,
             "cls": "warrior",
             "dead": 0,
-            "x": -7,
-            "z": -81
+            "x": 44.3,
+            "z": -92.5
           },
           {
             "pid": 20,
             "cls": "mage",
             "dead": 0,
-            "x": -2,
-            "z": -89
+            "x": 49.3,
+            "z": -100.5
           },
           {
             "pid": 21,
             "cls": "priest",
             "dead": 1,
-            "x": 23,
-            "z": 59
+            "x": 74.3,
+            "z": 47.5
           },
           {
             "pid": 22,
             "cls": "rogue",
             "dead": 0,
-            "x": -267,
-            "z": -171
+            "x": -215.7,
+            "z": -182.5
           }
         ],
         "corpse": {
-          "x": -19,
-          "z": -75
+          "x": 32.3,
+          "z": -86.5
         },
         "markers": [
           {
             "kind": "station",
             "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
+            "wx": 50.3,
+            "wz": -96.5,
             "mx": 50.4,
             "my": 101.4
           },
           {
-            "kind": "station",
-            "ref": "station:station_eastbrook_loom",
-            "wx": 2.45,
-            "wz": -78.85,
-            "mx": 32.805,
-            "my": 70.035
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 38.007,
-            "my": 89.16
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_apothecary",
-            "wx": 2.6,
-            "wz": -75.5,
-            "mx": 32.04,
-            "my": 52.95
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_tannery",
-            "wx": -1.2,
-            "wz": -74,
-            "mx": 51.42,
-            "my": 45.3
-          },
-          {
             "kind": "mob",
             "ref": "entity:4",
-            "wx": -17.5,
-            "wz": -76.75,
+            "wx": 33.8,
+            "wz": -88.25,
             "mx": 134.55,
             "my": 59.325
           },
           {
             "kind": "object-loot",
             "ref": "entity:6",
-            "wx": -5,
-            "wz": -88.75,
+            "wx": 46.3,
+            "wz": -100.25,
             "mx": 70.8,
             "my": 120.525
           },
           {
             "kind": "ally",
             "ref": "entity:8",
-            "wx": -14,
-            "wz": -86,
+            "wx": 37.3,
+            "wz": -97.5,
             "mx": 116.7,
             "my": 106.5,
             "ally": "friend"
@@ -3365,56 +3157,56 @@
           {
             "kind": "corpse",
             "ref": "corpse",
-            "wx": -19,
-            "wz": -75,
+            "wx": 32.3,
+            "wz": -86.5,
             "mx": 142.2,
             "my": 50.4
           },
           {
             "kind": "party-disc",
             "ref": "party:20",
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 55.5,
             "my": 121.8
           },
           {
             "kind": "party-arrow",
             "ref": "party:21",
-            "wx": 23,
-            "wz": 59,
+            "wx": 74.3,
+            "wz": 47.5,
             "mx": 66.087,
             "my": 11.407
           },
           {
             "kind": "party-arrow",
             "ref": "party:22",
-            "wx": -267,
-            "wz": -171,
+            "wx": -215.7,
+            "wz": -182.5,
             "mx": 148.257,
             "my": 104.281
           },
           {
             "kind": "npc",
             "ref": "entity:2",
-            "wx": -0.75,
-            "wz": -77.5,
+            "wx": 50.55,
+            "wz": -89,
             "mx": 49.125,
             "my": 63.15
           },
           {
             "kind": "npc",
             "ref": "entity:3",
-            "wx": -11,
-            "wz": -72,
+            "wx": 40.3,
+            "wz": -83.5,
             "mx": 101.4,
             "my": 35.1
           },
           {
             "kind": "player",
             "ref": "player",
-            "wx": -7,
-            "wz": -81,
+            "wx": 44.3,
+            "wz": -92.5,
             "mx": 81,
             "my": 81
           }
@@ -3424,8 +3216,8 @@
     {
       "in": {
         "snapshot": "station",
-        "px": -7,
-        "pz": -81,
+        "px": 44.3,
+        "pz": -92.5,
         "zoom": 3,
         "profile": "compact",
         "canvas": 162,
@@ -3437,63 +3229,63 @@
           {
             "id": 2,
             "kind": "npc",
-            "x": -0.75,
-            "z": -77.5,
+            "x": 50.55,
+            "z": -89,
             "quest": true
           },
           {
             "id": 3,
             "kind": "npc",
-            "x": -11,
-            "z": -72
+            "x": 40.3,
+            "z": -83.5
           },
           {
             "id": 4,
             "kind": "mob",
-            "x": -17.5,
-            "z": -76.75,
+            "x": 33.8,
+            "z": -88.25,
             "hostile": true
           },
           {
             "id": 5,
             "kind": "mob",
-            "x": 23,
-            "z": -93,
+            "x": 74.3,
+            "z": -104.5,
             "hostile": true
           },
           {
             "id": 6,
             "kind": "object",
-            "x": -5,
-            "z": -88.75,
+            "x": 46.3,
+            "z": -100.25,
             "lootable": true
           },
           {
             "id": 7,
             "kind": "mob",
-            "x": 393,
-            "z": -81,
+            "x": 444.3,
+            "z": -92.5,
             "hostile": true
           },
           {
             "id": 8,
             "kind": "player",
-            "x": -14,
-            "z": -86,
+            "x": 37.3,
+            "z": -97.5,
             "ally": "friend"
           },
           {
             "id": 9,
             "kind": "player",
-            "x": 4,
-            "z": -68,
+            "x": 55.3,
+            "z": -79.5,
             "ally": "guild"
           },
           {
             "id": 10,
             "kind": "player",
-            "x": -4,
-            "z": -78
+            "x": 47.3,
+            "z": -89.5
           }
         ],
         "party": [
@@ -3501,97 +3293,65 @@
             "pid": 1,
             "cls": "warrior",
             "dead": 0,
-            "x": -7,
-            "z": -81
+            "x": 44.3,
+            "z": -92.5
           },
           {
             "pid": 20,
             "cls": "mage",
             "dead": 0,
-            "x": -2,
-            "z": -89
+            "x": 49.3,
+            "z": -100.5
           },
           {
             "pid": 21,
             "cls": "priest",
             "dead": 1,
-            "x": 23,
-            "z": 59
+            "x": 74.3,
+            "z": 47.5
           },
           {
             "pid": 22,
             "cls": "rogue",
             "dead": 0,
-            "x": -267,
-            "z": -171
+            "x": -215.7,
+            "z": -182.5
           }
         ],
         "corpse": {
-          "x": -19,
-          "z": -75
+          "x": 32.3,
+          "z": -86.5
         },
         "markers": [
           {
             "kind": "station",
             "ref": "station:station_eastbrook_forge",
-            "wx": -1,
-            "wz": -85,
+            "wx": 50.3,
+            "wz": -96.5,
             "mx": 50.4,
             "my": 101.4
           },
           {
-            "kind": "station",
-            "ref": "station:station_eastbrook_loom",
-            "wx": 2.45,
-            "wz": -78.85,
-            "mx": 32.805,
-            "my": 70.035
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_toolworks",
-            "wx": 1.43,
-            "wz": -82.6,
-            "mx": 38.007,
-            "my": 89.16
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_apothecary",
-            "wx": 2.6,
-            "wz": -75.5,
-            "mx": 32.04,
-            "my": 52.95
-          },
-          {
-            "kind": "station",
-            "ref": "station:station_eastbrook_tannery",
-            "wx": -1.2,
-            "wz": -74,
-            "mx": 51.42,
-            "my": 45.3
-          },
-          {
             "kind": "mob",
             "ref": "entity:4",
-            "wx": -17.5,
-            "wz": -76.75,
+            "wx": 33.8,
+            "wz": -88.25,
             "mx": 134.55,
             "my": 59.325
           },
           {
             "kind": "object-loot",
             "ref": "entity:6",
-            "wx": -5,
-            "wz": -88.75,
+            "wx": 46.3,
+            "wz": -100.25,
             "mx": 70.8,
             "my": 120.525
           },
           {
             "kind": "ally",
             "ref": "entity:8",
-            "wx": -14,
-            "wz": -86,
+            "wx": 37.3,
+            "wz": -97.5,
             "mx": 116.7,
             "my": 106.5,
             "ally": "friend"
@@ -3599,56 +3359,56 @@
           {
             "kind": "corpse",
             "ref": "corpse",
-            "wx": -19,
-            "wz": -75,
+            "wx": 32.3,
+            "wz": -86.5,
             "mx": 142.2,
             "my": 50.4
           },
           {
             "kind": "party-disc",
             "ref": "party:20",
-            "wx": -2,
-            "wz": -89,
+            "wx": 49.3,
+            "wz": -100.5,
             "mx": 55.5,
             "my": 121.8
           },
           {
             "kind": "party-arrow",
             "ref": "party:21",
-            "wx": 23,
-            "wz": 59,
+            "wx": 74.3,
+            "wz": 47.5,
             "mx": 66.844,
             "my": 14.937
           },
           {
             "kind": "party-arrow",
             "ref": "party:22",
-            "wx": -267,
-            "wz": -171,
+            "wx": -215.7,
+            "wz": -182.5,
             "mx": 144.846,
             "my": 103.101
           },
           {
             "kind": "npc",
             "ref": "entity:2",
-            "wx": -0.75,
-            "wz": -77.5,
+            "wx": 50.55,
+            "wz": -89,
             "mx": 49.125,
             "my": 63.15
           },
           {
             "kind": "npc",
             "ref": "entity:3",
-            "wx": -11,
-            "wz": -72,
+            "wx": 40.3,
+            "wz": -83.5,
             "mx": 101.4,
             "my": 35.1
           },
           {
             "kind": "player",
             "ref": "player",
-            "wx": -7,
-            "wz": -81,
+            "wx": 44.3,
+            "wz": -92.5,
             "mx": 81,
             "my": 81
           }
@@ -3808,10 +3568,10 @@
           {
             "kind": "gather-node",
             "ref": "node:ore_eastbrook_6",
-            "wx": -15,
-            "wz": 137,
-            "mx": 82.887,
-            "my": 111.702
+            "wx": -28.37,
+            "wz": 153.19,
+            "mx": 105.616,
+            "my": 84.179
           },
           {
             "kind": "mob",
@@ -4067,10 +3827,10 @@
           {
             "kind": "gather-node",
             "ref": "node:ore_eastbrook_6",
-            "wx": -15,
-            "wz": 137,
-            "mx": 82.887,
-            "my": 111.702
+            "wx": -28.37,
+            "wz": 153.19,
+            "mx": 105.616,
+            "my": 84.179
           },
           {
             "kind": "mob",
@@ -4318,10 +4078,10 @@
           {
             "kind": "gather-node",
             "ref": "node:ore_eastbrook_6",
-            "wx": -15,
-            "wz": 137,
-            "mx": 83.831,
-            "my": 127.053
+            "wx": -28.37,
+            "wz": 153.19,
+            "mx": 117.924,
+            "my": 85.769
           },
           {
             "kind": "mob",
@@ -4561,10 +4321,10 @@
           {
             "kind": "gather-node",
             "ref": "node:ore_eastbrook_6",
-            "wx": -15,
-            "wz": 137,
-            "mx": 83.831,
-            "my": 127.053
+            "wx": -28.37,
+            "wz": 153.19,
+            "mx": 117.924,
+            "my": 85.769
           },
           {
             "kind": "mob",
@@ -4796,10 +4556,10 @@
           {
             "kind": "gather-node",
             "ref": "node:ore_eastbrook_6",
-            "wx": -15,
-            "wz": 137,
-            "mx": 84.774,
-            "my": 142.404
+            "wx": -28.37,
+            "wz": 153.19,
+            "mx": 130.232,
+            "my": 87.358
           },
           {
             "kind": "mob",
@@ -5031,10 +4791,10 @@
           {
             "kind": "gather-node",
             "ref": "node:ore_eastbrook_6",
-            "wx": -15,
-            "wz": 137,
-            "mx": 84.774,
-            "my": 142.404
+            "wx": -28.37,
+            "wz": 153.19,
+            "mx": 130.232,
+            "my": 87.358
           },
           {
             "kind": "mob",
